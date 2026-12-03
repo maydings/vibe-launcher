@@ -75,7 +75,7 @@ final class DockSampleView extends View {
             Wallpapers walls = Wallpapers.get(app);
             for (Wallpapers.Item item : walls.listOf(Wallpapers.ROTATION)) {
                 if (item.video) continue;
-                BitmapFactory.Options o = new BitmapFactory.Options();
+                BitmapFactory.Options o = Backdrops.srgb();
                 o.inSampleSize = 4;
                 found = BitmapFactory.decodeFile(walls.file(item).getPath(), o);
                 if (found != null) break;

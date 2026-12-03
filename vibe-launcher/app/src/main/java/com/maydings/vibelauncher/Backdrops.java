@@ -344,7 +344,7 @@ final class Backdrops {
             try {
                 Entry e = choose(pkg);
                 if (e != null) {
-                    bitmap = BitmapFactory.decodeFile(e.still.getPath());
+                    bitmap = BitmapFactory.decodeFile(e.still.getPath(), srgb());
                     logo = e.logo != null ? decodeLogo(e.logo) : null;
                     title = e.title;
                     link = e.link;
@@ -375,7 +375,7 @@ final class Backdrops {
             if (e == null) return;
             Bitmap bitmap, logo;
             try {
-                bitmap = BitmapFactory.decodeFile(e.still.getPath());
+                bitmap = BitmapFactory.decodeFile(e.still.getPath(), srgb());
                 logo = e.logo != null ? decodeLogo(e.logo) : null;
             } catch (RuntimeException | OutOfMemoryError x) {
                 return;   // a bad file or no memory: stay on the one showing
@@ -471,7 +471,7 @@ final class Backdrops {
             Bitmap bitmap = null, logo = null;
             if (first != null) {
                 try {
-                    bitmap = BitmapFactory.decodeFile(first.still.getPath());
+                    bitmap = BitmapFactory.decodeFile(first.still.getPath(), srgb());
                     if (bitmap != null && first.logo != null) logo = decodeLogo(first.logo);
                 } catch (RuntimeException | OutOfMemoryError x) {
                     if (bitmap != null) bitmap.recycle();
@@ -551,7 +551,7 @@ final class Backdrops {
             if (e == null) return;
             Bitmap bitmap, logo;
             try {
-                bitmap = BitmapFactory.decodeFile(e.still.getPath());
+                bitmap = BitmapFactory.decodeFile(e.still.getPath(), srgb());
                 logo = e.logo != null ? decodeLogo(e.logo) : null;
             } catch (RuntimeException | OutOfMemoryError x) {
                 return;   // a bad file or no memory: the next one in ten seconds
@@ -1450,7 +1450,7 @@ final class Backdrops {
      * smooth areas into visible bands.
      */
     private Bitmap decode(File file) {
-        BitmapFactory.Options o = new BitmapFactory.Options();
+        BitmapFactory.Options o = srgb();
         o.inJustDecodeBounds = true;
         BitmapFactory.decodeFile(file.getPath(), o);
         o.inJustDecodeBounds = false;
@@ -1458,6 +1458,16 @@ final class Backdrops {
         while (o.outWidth / (o.inSampleSize * 2) >= targetWidth) o.inSampleSize *= 2;
         o.inMutable = true;   // darkened in place
         return BitmapFactory.decodeFile(file.getPath(), o);
+    }
+
+    /**
+     * How a picture that's drawn is read: into sRGB. A photo with another colour profile (Adobe RGB, Display P3,
+     * as a phone's camera gives) otherwise keeps it, and the GPU converts the whole picture on every frame.
+     */
+    static BitmapFactory.Options srgb() {
+        BitmapFactory.Options o = new BitmapFactory.Options();
+        o.inPreferredColorSpace = android.graphics.ColorSpace.get(android.graphics.ColorSpace.Named.SRGB);
+        return o;
     }
 
     /**
@@ -1475,7 +1485,7 @@ final class Backdrops {
 
     /** A title logo, kept transparent and no wider than 800 px (it shows at about a third of the screen). */
     static Bitmap decodeLogo(File file) {
-        BitmapFactory.Options o = new BitmapFactory.Options();
+        BitmapFactory.Options o = srgb();
         o.inJustDecodeBounds = true;
         BitmapFactory.decodeFile(file.getPath(), o);
         o.inJustDecodeBounds = false;
@@ -1500,7 +1510,7 @@ final class Backdrops {
         int cellW = (targetWidth - WALL_GAP) / 2, cellH = (targetHeight - WALL_GAP) / 2;
         for (int i = 0; i < files.size(); i++) {
             String path = files.get(i).getPath();
-            BitmapFactory.Options o = new BitmapFactory.Options();
+            BitmapFactory.Options o = srgb();
             o.inJustDecodeBounds = true;
             BitmapFactory.decodeFile(path, o);
             o.inJustDecodeBounds = false;

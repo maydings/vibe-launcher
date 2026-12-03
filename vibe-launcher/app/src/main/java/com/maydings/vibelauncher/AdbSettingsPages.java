@@ -145,7 +145,7 @@ final class AdbSettingsPages {
         // Right under Default launcher, the other way, for devices whose software won't let ADB be turned on: an
         // accessibility service that answers the Home button. Always listed; greyed out with a note while ADB works,
         // the recommended way. On, it turns off.
-        homeButtonRow = page.add(R.string.home_button_accessibility,
+        homeButtonRow = page.add(R.string.remote_service,
                 () -> screen.ctx.getString(DefaultHome.homeButtonOn(screen.ctx) ? R.string.on : R.string.off), () -> {
                     if (DefaultHome.homeButtonOn(screen.ctx)) {
                         homeButtonOff();
@@ -169,7 +169,7 @@ final class AdbSettingsPages {
                             } else if (Adb.everWorked(screen.ctx)) {
                                 // Not now, but it has before: most likely debugging is only turned off. Said first;
                                 // the service still there to choose.
-                                screen.explainThenDo(R.string.home_button_accessibility, R.string.adb_worked_before,
+                                screen.explainThenDo(R.string.remote_service, R.string.adb_worked_before,
                                         R.string.home_button_anyway, () -> HomeButtonLink.offer(screen.host, null, this::showHomeButton));
                             } else {
                                 HomeButtonLink.offer(screen.host, null, this::showHomeButton);
@@ -418,6 +418,7 @@ final class AdbSettingsPages {
      */
     void adbWorks() {
         if (switchOffered || screen.host == null || !DefaultHome.homeButtonOn(screen.ctx)) return;
+        if (!RemoteButtons.list(screen.ctx).isEmpty()) return;   // the service stays: the remote's buttons need it
         switchOffered = true;
         screen.explainThenDo(R.string.adb_found_title, R.string.adb_found, R.string.home_make, () -> {
             if (DefaultHome.isHome(screen.ctx) && TvControl.stockOn(screen.ctx).isEmpty()) {

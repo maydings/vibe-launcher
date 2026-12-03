@@ -32,7 +32,7 @@ saved in the Download folder, which stays until you delete it.
 | Storage (`WRITE_EXTERNAL_STORAGE`, Android 10 and older only) | to save a settings backup in the Download folder and read it back, asked the first time you do |
 | Install packages (`REQUEST_INSTALL_PACKAGES`), close background apps (`KILL_BACKGROUND_PROCESSES`) | to install its own updates; Android asks you to confirm each install. The second closes the TV's Settings in the background so its install switch shows Vibe Launcher's name |
 | See all apps (`QUERY_ALL_PACKAGES`) | so Settings > Advanced can list every app on the TV, system parts too, to turn them off and on. The list stays on the TV |
-| Change secure settings (`WRITE_SECURE_SETTINGS`) | not given by installing: the TV's own ADB grants it the first time Settings > Advanced connects. Used only to turn debugging and Wireless debugging on and off (when Vibe Launcher needs it, and again when Settings closes, unless you switch that off) to set the animation speed you pick in Appearance, to turn the TV's own screensaver off or on when you switch it there, to set the TV's Private DNS when you turn on Ad blocking (below), and to turn on Vibe Launcher's own accessibility Home button when you press Agree in the window that says what it does (below); never for anything else, such as other accessibility services, turning any of them off, or the keyboard |
+| Change secure settings (`WRITE_SECURE_SETTINGS`) | not given by installing: the TV's own ADB grants it the first time Settings > Advanced connects. Used only to turn debugging and Wireless debugging on and off (when Vibe Launcher needs it, and again when Settings closes, unless you switch that off) to set the animation speed you pick in Appearance, to turn the TV's own screensaver off or on when you switch it there, to set the TV's Private DNS when you turn on Ad blocking (below), and to turn on Vibe Launcher's own Remote service when you press Agree in the window that says what it does (below); never for anything else, such as other accessibility services, turning any of them off, or the keyboard |
 
 **Settings > Advanced** turns apps off through the TV's own network debugging, which you
 turn on and allow yourself. Vibe Launcher connects only to the TV itself (`127.0.0.1`), never to another
@@ -44,17 +44,19 @@ there: turning an app off or on, making Vibe Launcher Home (or the TV's own home
 background apps, restarting the TV when you pick *Restart…* (after asking), and once, granting itself the permission above. Which apps it turned off is kept with
 its settings (and in a backup).
 
-## The accessibility Home button (off unless you turn it on)
+## The Remote service (an accessibility service, off unless you turn it on)
 
 Vibe Launcher becomes Home through the device's own ADB (Settings > Advanced > Default launcher). Only for devices whose
-software won't let ADB be turned on, Settings > Advanced > Home button (accessibility) offers an accessibility service
+software won't let ADB be turned on, Settings > Advanced > Remote service offers an accessibility service
 instead, which you turn on yourself in the device's Accessibility settings, after a window saying what it does; if ADB
 has given Vibe Launcher the permission above, pressing Agree in that window turns it on instead. Having *Home at
-power-on* on without it brings up the same window. While
-it's on, it sees the remote's keys and acts only on Home (a press opens Vibe Launcher, a hold the device's Settings),
-passing every other key on; and it hears only that one of the stock launcher's screens came up, to cover it. It reads
-nothing on screen, keeps nothing and sends nothing anywhere. If ADB works later, Vibe Launcher offers to become Home
-through it and turn the service off. Installing SmartTube
+power-on* on without it brings up the same window, and so does turning it on under Settings > General > Remote
+buttons, which needs it to answer a button in whatever app is in front. While
+it's on, it sees the remote's keys and acts only on Home (a press opens Vibe Launcher, a hold the device's Settings)
+and on the buttons you set up yourself under Remote buttons (each does what you chose for it: opens an app, switches
+input, or an action), passing every other key on; and it hears only that one of the stock launcher's screens came up,
+to cover it. It reads nothing on screen, keeps nothing and sends nothing anywhere. If ADB works later, Vibe Launcher
+offers to become Home through it and turn the service off, unless remote buttons are set up. Installing SmartTube
 is left to Downloader: Vibe Launcher only opens it on SmartTube's code.
 
 ## What goes over the network

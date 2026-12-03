@@ -255,7 +255,7 @@ final class AppleAerials {
         File kept = new File(dir, safe + ".jpg");
         if (kept.length() > 0) {
             try {
-                Bitmap b = BitmapFactory.decodeFile(kept.getPath());
+                Bitmap b = BitmapFactory.decodeFile(kept.getPath(), Backdrops.srgb());
                 if (b != null) return b;
             } catch (OutOfMemoryError ignored) {
                 return null;

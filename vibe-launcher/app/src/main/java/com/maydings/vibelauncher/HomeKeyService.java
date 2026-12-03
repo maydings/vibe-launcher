@@ -36,8 +36,11 @@ import java.util.Set;
  * - Settings > General > Restart… opens the TV's power menu when ADB can't be reached, and Settings >
  *   Advanced > Default launcher turns it off (HomeButtonLink); it's offered there only when no ADB answers.
  *
+ * It also does what the remote's buttons are set to in Settings > General > Remote buttons (RemoteButtons),
+ * whatever app is in front: for that it's turned on where Vibe Launcher is Home as well.
+ *
  * It hears only from the stock launchers, and only that one of their screens came up; it reads nothing on
- * screen. It sees every key and passes on all but Home. While a game controller is connected it stops
+ * screen. It sees every key and passes on all but Home and the buttons set up. While a game controller is connected it stops
  * looking at keys (with key filtering on, games stop seeing the controller's buttons as its own; upstream,
  * Steam Link with an Xbox controller): Home then reaches the stock launcher, which gets covered.
  */
@@ -132,18 +135,51 @@ public final class HomeKeyService extends AccessibilityService implements InputM
     private Set<String> findStockHome() {
         stockHome.clear();
         Set<String> packages = new HashSet<>();
-        Intent home = new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME);
-        for (ResolveInfo ri : getPackageManager().queryIntentActivities(home, PackageManager.MATCH_DISABLED_COMPONENTS)) {
-            ActivityInfo a = ri.activityInfo;
-            // Not this launcher, Android's chooser, or the "Starting…" screen Android shows before the unlock.
-            if (a == null || a.packageName.equals(getPackageName()) || a.packageName.equals("android")
-                    || a.name.endsWith("FallbackHome")) continue;
-            packages.add(a.packageName);
-            stockHome.add(a.packageName + "/" + a.name);
-            // An alias comes up under the activity it points to.
-            if (a.targetActivity != null) stockHome.add(a.packageName + "/" + a.targetActivity);
+        for (String category : STOCK_HOME_CATEGORIES) {
+            Intent home = new Intent(Intent.ACTION_MAIN).addCategory(category);
+            for (ResolveInfo ri : getPackageManager().queryIntentActivities(home, PackageManager.MATCH_DISABLED_COMPONENTS)) {
+                ActivityInfo a = ri.activityInfo;
+                // Not this launcher, Android's chooser, or the "Starting…" screen Android shows before the unlock.
+                if (a == null || a.packageName.equals(getPackageName()) || a.packageName.equals("android")
+                        || a.name.endsWith("FallbackHome")) continue;
+                packages.add(a.packageName);
+                stockHome.add(a.packageName + "/" + a.name);
+                // An alias comes up under the activity it points to.
+                if (a.targetActivity != null) stockHome.add(a.packageName + "/" + a.targetActivity);
+            }
         }
+        String boot = bootHome(systemProperty("persist.service.homepage.pkg"),
+                systemProperty("persist.service.homepage.cls"), packages);
+        if (boot != null) stockHome.add(boot);
         return packages;
+    }
+
+    /**
+     * The categories a TV's own launcher may be listed under: Android's, and the two Coocaa OS uses instead
+     * (upstream), where a look under Android's alone found none and the stock launcher was never covered.
+     */
+    static final String[] STOCK_HOME_CATEGORIES = {Intent.CATEGORY_HOME,
+            "android.intent.category.HOME.CC", "android.intent.category.HOME.CC_MAIN"};
+
+    /**
+     * The screen the firmware names as shown at start (Coocaa: persist.service.homepage.pkg and .cls), as
+     * "package/class", when its package is one of the stock launchers'; else null. It may be listed under no
+     * home category at all, and its class needn't be under its package.
+     */
+    static String bootHome(String pkg, String cls, Set<String> stockPackages) {
+        if (pkg == null || cls == null || pkg.isEmpty() || cls.isEmpty() || !stockPackages.contains(pkg)) return null;
+        return pkg + "/" + cls;
+    }
+
+    /** A system property; "" where there's none or the firmware won't have it read. */
+    @android.annotation.SuppressLint("PrivateApi")   // hidden, and the only place the firmware says it
+    private static String systemProperty(String key) {
+        try {
+            Object value = Class.forName("android.os.SystemProperties").getMethod("get", String.class).invoke(null, key);
+            return value == null ? "" : value.toString();
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            return "";
+        }
     }
 
     @Override
@@ -156,7 +192,8 @@ public final class HomeKeyService extends AccessibilityService implements InputM
     @Override
     protected boolean onKeyEvent(KeyEvent event) {
         if (!isPowerKey(event.getKeyCode())) lastKeyAt = SystemClock.uptimeMillis();   // the one that woke it doesn't count
-        if (event.getKeyCode() != KeyEvent.KEYCODE_HOME) return false;   // every other key goes on as usual
+        // Every other key goes on as usual, but for a button set up in Settings > General > Remote buttons.
+        if (event.getKeyCode() != KeyEvent.KEYCODE_HOME) return remoteButton(event);
         if (event.getAction() == KeyEvent.ACTION_DOWN) {
             // Decide once on initial key-down (avoids Binder IPC per key repeat and mid-press state flips).
             if (event.getRepeatCount() == 0) {
@@ -176,6 +213,68 @@ public final class HomeKeyService extends AccessibilityService implements InputM
             open(held ? SystemSettings.intent(this).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK) : homeIntent());
         }
         return true;
+    }
+
+    /** The set-up button that's down now (RemoteButtons), or null. */
+    private RemoteButtons.Button held;
+    /** Does its hold once it has been down long enough; null when it has none, or that's done or called off. */
+    private Runnable holdSoon;
+    /** This press has done something already (at once, with no hold to wait for, or its hold): its up does nothing. */
+    private boolean heldDone;
+    /** The user has unlocked since the TV started: only then can the buttons set up be read. */
+    private boolean unlocked;
+
+    /**
+     * A button set up in Settings > General > Remote buttons: kept from the app in front, and what it's set to
+     * done instead. With only a press set, at once; with a hold as well, the hold as soon as it has been down
+     * that long, else the press as it comes up. While Settings asks which button (Add a button), the press goes
+     * there. Any other key: false, and it goes on as usual.
+     */
+    private boolean remoteButton(KeyEvent event) {
+        int code = event.getKeyCode();
+        String key = RemoteButtons.mappable(code) ? RemoteButtons.key(code, event.getScanCode()) : null;
+        if (event.getAction() == KeyEvent.ACTION_DOWN) {
+            if (event.getRepeatCount() > 0) return held != null && held.key.equals(key);
+            letGo();
+            if (key == null) return false;
+            java.util.function.Consumer<KeyEvent> learner = RemoteButtons.learner;
+            if (!unlocked) {   // asked until it's so, then no more: it stays so until the TV restarts
+                UserManager um = getSystemService(UserManager.class);
+                unlocked = um == null || um.isUserUnlocked();
+                if (!unlocked) return false;   // the settings can't be read yet
+            }
+            RemoteButtons.Button button = learner != null ? new RemoteButtons.Button(key) : RemoteButtons.find(this, key);
+            if (button == null) return false;
+            held = button;
+            heldDone = true;
+            if (learner != null) {
+                learner.accept(event);
+            } else if (button.hold.isEmpty()) {
+                RemoteButtons.run(this, button.press);
+            } else {
+                heldDone = false;
+                holdSoon = () -> {
+                    holdSoon = null;
+                    heldDone = true;
+                    RemoteButtons.run(this, button.hold);
+                };
+                handler.postDelayed(holdSoon, ViewConfiguration.getLongPressTimeout());
+            }
+            return true;
+        }
+        if (held == null || !held.key.equals(key)) return false;
+        RemoteButtons.Button button = held;
+        boolean done = heldDone;
+        letGo();
+        if (!done && !event.isCanceled()) RemoteButtons.run(this, button.press);
+        return true;
+    }
+
+    /** No set-up button is down any more: its hold, if still to come, is called off. */
+    private void letGo() {
+        if (holdSoon != null) handler.removeCallbacks(holdSoon);
+        holdSoon = null;
+        held = null;
     }
 
     private static boolean isPowerKey(int keyCode) {
@@ -260,6 +359,8 @@ public final class HomeKeyService extends AccessibilityService implements InputM
         HomeButtonLink.turnOff = null;
         handler.removeCallbacksAndMessages(null);
         pendingPowerOn = null;
+        holdSoon = null;
+        held = null;
         if (screenOnReceiver != null) {
             try {
                 unregisterReceiver(screenOnReceiver);

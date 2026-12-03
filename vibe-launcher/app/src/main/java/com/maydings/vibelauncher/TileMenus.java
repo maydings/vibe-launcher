@@ -45,6 +45,10 @@ final class TileMenus {
                 home.adapter.startMove(at);
                 Toast.makeText(home, R.string.move_hint, Toast.LENGTH_LONG).show();
             });
+            if (RunningApps.open.contains(pkg)) {   // open now: closed from here
+                home.addInputRow(rows, popup, R.drawable.ic_close, home.getString(R.string.close), -1,
+                    () -> RunningApps.close(home, pkg, home.handler, home::runningChanged));
+            }
             home.addInputRow(rows, popup, R.drawable.ic_edit, home.getString(R.string.edit_tile), -1, () -> editTile(pkg, card, home.adapter));
             home.addInputRow(rows, popup, R.drawable.ic_folder, home.getString(R.string.new_folder), -1, () -> home.newFolder(pkg));
             if (!home.shownFolders().isEmpty()) {
@@ -343,6 +347,10 @@ final class TileMenus {
             tiles.startMove(at);
             Toast.makeText(home, R.string.move_hint, Toast.LENGTH_LONG).show();
         });
+        if (RunningApps.open.contains(pkg)) {
+            home.addInputRow(rows, popup, R.drawable.ic_close, home.getString(R.string.close), -1,
+                    () -> RunningApps.close(home, pkg, home.handler, home::runningChanged));
+        }
         home.addInputRow(rows, popup, R.drawable.ic_edit, home.getString(R.string.edit_tile), -1, () -> editTile(pkg, card, tiles));
         home.addInputRow(rows, popup, R.drawable.ic_home, home.getString(R.string.move_to_home), -1, () -> {
             home.adapter.folders.reread();

@@ -1,0 +1,7 @@
+* Remote buttons (Settings > General): give a spare button on your remote something to do in any app. A press and a hold can each open an app, switch to a TV input, or do an action: Vibe Launcher, its settings, the TV's settings, the input list, the screensaver, mute, sleep or the power menu. Buttons the TV keeps for itself, such as some TVs' own app buttons, can't be set up.
+* The accessibility service is now called Remote service (Vibe Launcher Remote Service in Android's settings). It carries out the remote buttons as well as the Home button, and the Remote buttons page turns it on and off.
+* Running apps: an app you opened and haven't closed has a green dot on its tile, and Close in its menu. Needs ADB; Settings > Appearance turns the dots off.
+* Pictures with a wide-colour profile are read as standard colour once, which is lighter on the TV while they're on screen.
+* With the Remote service on, Home frees its tile pictures when the TV is short of memory and another app is in front.
+* The TV settings fallback skips a settings screen the TV doesn't have. The Remote service finds the stock launcher on Coocaa TVs.
+* Long notices scroll where they didn't fit the screen. Turkish wording fixes.

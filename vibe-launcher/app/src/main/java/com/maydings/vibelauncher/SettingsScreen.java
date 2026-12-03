@@ -607,6 +607,11 @@ final class SettingsScreen {
         Row channelKeys = page.toggle(R.string.ignore_channel_keys, settings::ignoreChannelKeys,
                 settings::setIgnoreChannelKeys);
         channelKeys.about = R.string.ignore_channel_keys_short;
+        Row buttons = page.link(R.string.remote_buttons, () -> {
+            int set = RemoteButtons.list(ctx).size();
+            return set == 0 ? "" : String.valueOf(set);
+        }, remotePages::buttons);
+        buttons.about = R.string.remote_buttons_short;
         // The TV restarted through its own ADB (an app may not restart it), after asking. runAdb connects first,
         // walking through turning ADB on where it isn't yet; the reboot then goes without waiting for an answer,
         // which would never come (the connection drops) and read as a failure.
@@ -775,6 +780,7 @@ final class SettingsScreen {
         saver.about = R.string.system_screensaver_short;
         page.link(R.string.clock, () -> clockName(settings.clockHours()), this::clockHours);
         page.toggle(R.string.carets, settings::carets, settings::setCarets);
+        page.toggle(R.string.running_apps, settings::runningApps, settings::setRunningApps).about = R.string.running_apps_short;
         page.link(R.string.glass_color, this::swatch, this::glassColour);
         page.link(R.string.dock_opacity, () -> Percent.format(settings.dockOpacity()), () -> opacity(false));
         // Both bars: the full one's strip, and the minimal one's tint where apps scroll up under it.
@@ -2130,6 +2136,7 @@ MainActivity.showError(host, R.string.anim_short);
 
     /** Apps and all under it: the TV's debugging, the clean-up, the default launcher, ad blocking. */
     final AdbSettingsPages adbPages = new AdbSettingsPages(this);
+    final RemoteButtonPages remotePages = new RemoteButtonPages(this);
 
     /**
      * What to do in Android's settings, in a window like the update's (a message at the bottom of the screen went

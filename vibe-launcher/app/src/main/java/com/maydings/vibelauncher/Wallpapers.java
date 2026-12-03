@@ -225,7 +225,7 @@ final class Wallpapers {
      * scaled to the screen by the view, so a tile picture comes out soft. Null when it can't be read. Worker thread.
      */
     Bitmap backdrop(Item item) {
-        BitmapFactory.Options o = new BitmapFactory.Options();
+        BitmapFactory.Options o = Backdrops.srgb();
         o.inMutable = !item.dark;
         try {
             Bitmap b = BitmapFactory.decodeFile(file(item).getPath(), o);
@@ -759,7 +759,7 @@ final class Wallpapers {
 
     /** A picture cut to the screen (centre-crop), as it looks; null when it isn't one. */
     private static Bitmap render(File file, int w, int h) {
-        BitmapFactory.Options o = new BitmapFactory.Options();
+        BitmapFactory.Options o = Backdrops.srgb();
         o.inJustDecodeBounds = true;
         BitmapFactory.decodeFile(file.getPath(), o);
         if (o.outWidth <= 0 || o.outHeight <= 0) return null;

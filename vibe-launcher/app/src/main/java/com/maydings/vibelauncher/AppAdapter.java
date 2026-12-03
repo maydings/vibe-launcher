@@ -669,13 +669,37 @@ public class AppAdapter extends RecyclerView.Adapter<AppAdapter.Holder> {
     }
 
     /**
-     * The parts that change while moving: dock label visibility and the move outline. The outline is an open
+     * The parts that change with the tile's picture staying: dock label visibility, the move outline, and the dot
+     * of an app that's open. The outline is an open
      * folder's: on Home the highlight round the tile turns white instead (GlassView.setMoving).
      */
     private void bindState(Holder h, int position) {
         h.name.setVisibility(inDock(position) ? View.INVISIBLE : View.VISIBLE);   // the dock has no labels
         h.card.setForeground(position == moving && openFolder != null
                 ? ctx.getDrawable(R.drawable.move_outline) : null);
+        h.running.setVisibility(open(items.get(position)) ? View.VISIBLE : View.INVISIBLE);
+    }
+
+    /** The app is open now, or one in the folder is (RunningApps). */
+    private static boolean open(Entry e) {
+        java.util.Set<String> open = RunningApps.open;
+        if (open.isEmpty() || e.allApps) return false;
+        if (e.folderId == null) return open.contains(e.pkg);
+        for (Entry member : e.members) if (open.contains(member.pkg)) return true;
+        return false;
+    }
+
+    /**
+     * Which apps are open has changed: the dots of the tiles on screen, set on them directly. Not through a
+     * change to the list, which lays the tiles out again under the highlight.
+     */
+    void runningChanged(RecyclerView tiles) {
+        for (int i = 0; i < tiles.getChildCount(); i++) {
+            RecyclerView.ViewHolder holder = tiles.getChildViewHolder(tiles.getChildAt(i));
+            int position = holder.getBindingAdapterPosition();
+            if (position == RecyclerView.NO_POSITION || !(holder instanceof Holder)) continue;
+            ((Holder) holder).running.setVisibility(open(items.get(position)) ? View.VISIBLE : View.INVISIBLE);
+        }
     }
 
     @Override
@@ -848,6 +872,8 @@ public class AppAdapter extends RecyclerView.Adapter<AppAdapter.Holder> {
         final ImageView icon;
         final TextView label;
         final TextView name;
+        /** The green dot of an app that's open. */
+        final View running;
         /** OK ends move mode on key down; swallow the matching key up so it doesn't launch the app. */
         private boolean swallowOkUp;
 
@@ -859,6 +885,7 @@ public class AppAdapter extends RecyclerView.Adapter<AppAdapter.Holder> {
             icon = v.findViewById(R.id.icon);
             label = v.findViewById(R.id.label);
             name = v.findViewById(R.id.name);
+            running = v.findViewById(R.id.running);
 
             final float density = v.getResources().getDisplayMetrics().density;
             card.setOutlineProvider(new ViewOutlineProvider() {

@@ -119,7 +119,7 @@ final class TilePictures {
     }
 
     private static Bitmap decodeForTile(File file) {
-        android.graphics.BitmapFactory.Options o = new android.graphics.BitmapFactory.Options();
+        android.graphics.BitmapFactory.Options o = Backdrops.srgb();
         o.inJustDecodeBounds = true;
         android.graphics.BitmapFactory.decodeFile(file.getPath(), o);
         if (o.outWidth <= 0 || o.outHeight <= 0) return null;
@@ -215,7 +215,7 @@ final class TilePictures {
         if (comma < 0) return null;
         try {
             byte[] bytes = android.util.Base64.decode(dataUrl.substring(comma + 1), android.util.Base64.DEFAULT);
-            android.graphics.BitmapFactory.Options o = new android.graphics.BitmapFactory.Options();
+            android.graphics.BitmapFactory.Options o = Backdrops.srgb();
             o.inJustDecodeBounds = true;
             android.graphics.BitmapFactory.decodeByteArray(bytes, 0, bytes.length, o);
             if (o.outWidth <= 0 || o.outHeight <= 0 || o.outWidth > 4096 || o.outHeight > 4096) return null;

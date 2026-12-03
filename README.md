@@ -61,6 +61,9 @@ that app has. Hold OK to open that exact film or episode.
 Apps can go in folders. A folder in the dock gets a small dial above it. Turn it with Left and Right and the
 picture behind follows whichever app is in the middle.
 
+An app you opened and haven't closed has a green dot on its tile, and Close in its menu (hold OK). The TV is
+asked through ADB each time Home comes up, so the dots need ADB; Settings > Appearance turns them off.
+
 | ![A folder's dial above the dock, HBO Max in the middle](vibe-launcher/docs/folder-dial.jpg) | ![The fuller top bar, with the date and labelled buttons](vibe-launcher/docs/home.jpg) |
 |---|---|
 
@@ -195,7 +198,7 @@ From there you have:
   a filtering service. AdGuard, AdGuard Family and Mullvad are built in, or add your own. Ads that are part of
   the video itself, as on YouTube and Prime Video, still show. Needs Android 9 or newer.
 - **Default launcher**: makes Vibe Launcher the real Home, or puts the stock launcher back.
-- **Home button (accessibility)**: for devices that won't let ADB be turned on at all. An accessibility
+- **Remote service**: for devices that won't let ADB be turned on at all. An accessibility
   service makes the remote's Home button open Vibe Launcher. Use ADB when you can.
 
 The parts a TV can't run without are protected and can't be switched off here: Android itself, the Play
@@ -208,6 +211,11 @@ back.
 ## The rest
 
 **Weather** sits under the clock. It works out your city by itself, or you can pick one.
+
+**Remote buttons** (Settings > General) give a button on your remote something to do in any app: open an app,
+switch to an input, or an action such as mute, sleep or the screensaver. A press and a hold can each have their
+own. Add a button by pressing it; the arrows, OK, Back, Home and power stay as they are. It works through the
+Remote service (an accessibility service), which the same page turns on, and pauses while a game controller is connected.
 
 **Backup and restore** saves your whole setup to your phone or to the TV: your layout and pictures along with
 your settings and keys, encrypted with a passphrase you choose. Use it to move to another TV. What you switched off stays with each TV.

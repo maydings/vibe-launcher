@@ -47,6 +47,16 @@
             android:textSize="13sp"
             android:fontFamily="@string/font_regular"
             android:visibility="gone" />
+
+        <!-- The app is open (RunningApps). -->
+        <View
+            android:id="@+id/running"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="5dp"
+            android:background="@drawable/running_dot"
+            android:visibility="invisible" />
     </FrameLayout>
 
     <TextView

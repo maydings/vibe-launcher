@@ -49,6 +49,7 @@ public final class SettingsActivity extends Activity {
         super.onResume();
         screen.showSmartTube();   // installed or signed in meanwhile
         screen.adbPages.showHomeButton();   // turned on or off in Accessibility meanwhile
+        screen.remotePages.showService();
         screen.showWallpapers();   // some picked in a browsing grid meanwhile
         if (screen.fontsChanged()) {   // the chosen font deleted in Fonts: Home and Settings in Outfit again
             MainActivity home = MainActivity.current();

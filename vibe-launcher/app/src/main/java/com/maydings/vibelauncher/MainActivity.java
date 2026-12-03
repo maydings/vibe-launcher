@@ -23,7 +23,6 @@ import android.graphics.drawable.GradientDrawable;
 import android.icu.text.MeasureFormat;
 import android.icu.util.Measure;
 import android.icu.util.MeasureUnit;
-import android.media.tv.TvContract;
 import android.media.tv.TvInputInfo;
 import android.media.tv.TvInputManager;
 import android.net.ConnectivityManager;
@@ -393,6 +392,9 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         // only a fade.
         getWindow().getDecorView().post(() -> handler.postDelayed(() -> SettingsScreen.prepare(this), 1000));
         setContentView(R.layout.activity_main);
+        // A remote button started Home for something of Home's own (doRemote): once, not again when it's remade.
+        remoteDo = getIntent().getStringExtra(RemoteButtons.EXTRA);
+        getIntent().removeExtra(RemoteButtons.EXTRA);
         density = getResources().getDisplayMetrics().density;
         // Tiles per row: chosen in Vibe Launcher settings (4, 5 or 6), else by the screen's size.
         settings = new VibeSettings(this);
@@ -754,11 +756,35 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     @Override
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
+        remoteDo = intent == null ? null : intent.getStringExtra(RemoteButtons.EXTRA);
+        // The power-on one leaves Home as it was, and so does a remote button's.
         boolean pressed = intent != null && intent.hasCategory(Intent.CATEGORY_HOME)
-                && !intent.getBooleanExtra(PowerOnHome.EXTRA, false);   // the power-on one leaves Home as it was
+                && !intent.getBooleanExtra(PowerOnHome.EXTRA, false) && remoteDo == null;
         // Pressed with Home already in front.
         if (pressed && !rebuildOnResume && !backFromApp) homeToTop = true;
-        if (pressed) closeFolder();
+        if (pressed || remoteDo != null) closeFolder();
+    }
+
+    /** Which apps are open has changed (RunningApps): their dots, on Home and in an open folder. */
+    void runningChanged() {
+        adapter.runningChanged(grid);
+        if (folderView != null) folderView.adapter.runningChanged(folderView.grid);
+    }
+
+    /** What a remote button opened Home for (RemoteButtons.EXTRA), until it's done; null otherwise. */
+    private String remoteDo;
+
+    /**
+     * Home's own, asked for by a remote button: its settings, the input list or the screensaver. Once Home has
+     * the window's focus (the list and the screensaver need it), so from onResume and from its coming.
+     */
+    private void doRemote() {
+        if (remoteDo == null || !inFront || !hasWindowFocus()) return;
+        String what = remoteDo;
+        remoteDo = null;
+        if (what.equals(RemoteButtons.SETTINGS)) openSettings();
+        else if (what.equals(RemoteButtons.INPUTS)) topBarMenus.showInputs();
+        else if (what.equals(RemoteButtons.SCREENSAVER)) startSlideshow();
     }
 
     @Override
@@ -770,6 +796,8 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         refreshWeather();   // its settings may have changed meanwhile too
         applyWallpaperChange();   // and the custom wallpapers
         inFront = true;
+        grid.post(this::doRemote);   // what a remote button opened Home for, once Home is laid out
+        RunningApps.refresh(this, handler, this::runningChanged);   // an app opened or closed meanwhile
         flightBoard.setPaused(false);
         applyFlights();   // and the flights overhead, asked for while Home is in front
         applyTopBarStyle();   // and the top bar's look
@@ -887,6 +915,12 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         super.onStop();
         started = false;
         wallpaperVideo.letGo();   // the decoder is the app's that's in front now
+        // With the Remote service on, the process stays in the foreground: Android says memory is running low
+        // once, often while Home is still in front (which keeps its tiles), and again only when the level changes.
+        // Read now that Home is gone, so the tiles go even when it was said too early (upstream).
+        android.app.ActivityManager.RunningAppProcessInfo state = new android.app.ActivityManager.RunningAppProcessInfo();
+        android.app.ActivityManager.getMyMemoryState(state);
+        onTrimMemory(state.lastTrimLevel);
         if (clockRefresh != null) clockRefresh.stop();
         backFromApp = !inSettings;   // Settings is part of Home: no new picture for coming back from it
     }
@@ -976,6 +1010,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
         // A video wallpaper plays only while Home is what's in front: not under a menu, a dialog or Settings.
         if (hasFocus && heroShown) wallpaperVideo.resume();
         else wallpaperVideo.pause();
+        if (hasFocus) doRemote();
     }
 
     @Override
@@ -2897,6 +2932,15 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
             window.setLayout((int) (560 * activity.getResources().getDisplayMetrics().density),
                     ViewGroup.LayoutParams.WRAP_CONTENT);
         }
+        // Long text scrolls in at most half the screen; then Up from the buttons reaches it, and Up and Down scroll.
+        android.widget.ScrollView scroll = panel.findViewById(R.id.notesScroll);
+        int cap = activity.getResources().getDisplayMetrics().heightPixels / 2;
+        scroll.post(() -> {
+            if (scroll.getHeight() <= cap) return;
+            scroll.getLayoutParams().height = cap;
+            scroll.setFocusable(true);
+            scroll.requestLayout();
+        });
         boolean[] chose = {false};
         panel.findViewById(R.id.cancelUpdate).setOnClickListener(v -> dialog.dismiss());
         okButton.setOnClickListener(v -> {
@@ -3805,17 +3849,8 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
      * on WhaleOS). Without a TV app, or if it doesn't answer, the address goes out to whichever handles it.
      */
     void openInput(String id) {
-        Intent view = new Intent(Intent.ACTION_VIEW).setDataAndType(
-                TvContract.buildChannelUriForPassthroughInput(id), "vnd.android.cursor.item/channel");
-        if (!liveTvPkg.isEmpty()) {
-            try {
-                startActivity(new Intent(view).setPackage(liveTvPkg).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
-                return;
-            } catch (ActivityNotFoundException | SecurityException ignored) {
-                // Not the TV app's: as before.
-            }
-        }
-        open(view);
+        Intent view = RemoteButtons.inputIntent(id);
+        if (!RemoteButtons.openInTvApp(this, view)) open(view);
     }
 
     void addSeparator(LinearLayout rows) {

@@ -96,12 +96,13 @@ final class Backup {
         Map<String, Map<String, String>> m = new HashMap<>();
         Map<String, String> vs = new HashMap<>();
         for (String k : new String[]{"tmdbKey", "youtubeKey", "plexToken", "pexelsKey", "pixabayKey",
-                "openSkyId", "openSkySecret", "uiFont", "clockFont", "language", "weatherCity", "artOrder"}) {
+                "openSkyId", "openSkySecret", "uiFont", "clockFont", "language", "weatherCity", "artOrder",
+                "remoteButtons"}) {
             vs.put(k, "s");
         }
         for (String k : new String[]{"topBarMinimal", "showClock", "showDate", "hideInactiveInputs",
                 "autoHideBar", "slideshowClock", "carets", "jpegStills", "powerOnHome", "adbOffWhenDone",
-                "ignoreChannelKeys", "weatherOn", "titleInfo", "flightsOverColour"}) {
+                "ignoreChannelKeys", "runningApps", "weatherOn", "titleInfo", "flightsOverColour"}) {
             vs.put(k, "b");
         }
         for (String k : new String[]{"wallpaperMode", "dockOpacity", "topBarOpacity", "columns", "dockApps",

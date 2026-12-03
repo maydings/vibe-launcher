@@ -40,6 +40,8 @@ final class VibeSettings {
     private static final String APPS_OFF = "appsOff";
     private static final String ADB_OFF_WHEN_DONE = "adbOffWhenDone";
     private static final String IGNORE_CHANNEL_KEYS = "ignoreChannelKeys";
+    private static final String RUNNING_APPS = "runningApps";
+    private static final String REMOTE_BUTTONS = "remoteButtons";
     private static final String ART_ORDER = "artOrder";
     private static final String WEATHER_ON = "weatherOn", WEATHER_STYLE = "weatherStyle", WEATHER_UNITS = "weatherUnits";
     private static final String WEATHER_CITY = "weatherCity", WEATHER_LAT = "weatherLat", WEATHER_LON = "weatherLon";
@@ -322,6 +324,15 @@ final class VibeSettings {
         prefs.edit().putBoolean(ADB_OFF_WHEN_DONE, off).apply();
     }
 
+    /** A green dot on the tiles of the apps that are open (RunningApps); on by default. */
+    boolean runningApps() {
+        return prefs.getBoolean(RUNNING_APPS, true);
+    }
+
+    void setRunningApps(boolean on) {
+        prefs.edit().putBoolean(RUNNING_APPS, on).apply();
+    }
+
     /** Channel Up and Down do nothing on Home, instead of opening the TV's own TV app (off by default). */
     boolean ignoreChannelKeys() {
         return prefs.getBoolean(IGNORE_CHANNEL_KEYS, false);
@@ -329,6 +340,15 @@ final class VibeSettings {
 
     void setIgnoreChannelKeys(boolean on) {
         prefs.edit().putBoolean(IGNORE_CHANNEL_KEYS, on).apply();
+    }
+
+    /** The remote's buttons given something to do, as RemoteButtons keeps them ("" for none). */
+    String remoteButtons() {
+        return prefs.getString(REMOTE_BUTTONS, "");
+    }
+
+    void setRemoteButtons(String buttons) {
+        prefs.edit().putString(REMOTE_BUTTONS, buttons).apply();
     }
 
     /** The weather under the date on Home (on by default). */

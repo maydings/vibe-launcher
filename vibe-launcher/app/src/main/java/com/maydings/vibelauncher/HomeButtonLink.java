@@ -58,12 +58,13 @@ final class HomeButtonLink {
                 + activity.getString(R.string.home_key_disclosure) + "\n\n"
                 + activity.getString(R.string.home_key_disclosure_more, activity.getString(R.string.power_on_home),
                         activity.getString(R.string.restart)) + "\n\n"
+                + activity.getString(R.string.home_key_buttons) + "\n\n"
                 + steps;
         Runnable toSettings = () -> {
             if (direct) openSettings(activity);
             else openAndroidSettings(activity);
         };
-        MainActivity.showNotice(activity, R.string.home_key_disclosure_title, text, R.string.home_key_agree,
+        MainActivity.showNotice(activity, R.string.remote_service, text, R.string.home_key_agree,
                 () -> {
                     if (!write || !TvControl.turnOnHomeButton(activity)) {
                         toSettings.run();

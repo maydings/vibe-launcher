@@ -6,7 +6,7 @@ import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.provider.Settings;
 
-/** The TV's own Settings: the gear menu's Android settings row, and holding Home with the Home button service on. */
+/** The TV's own Settings: the gear menu's Android settings row, and holding Home with the Remote service on. */
 final class SystemSettings {
 
     /** The TV settings apps' main screens, tried in turn: Android TV's own, then TCL's (upstream). */
@@ -27,8 +27,13 @@ final class SystemSettings {
         PackageManager pm = context.getPackageManager();
         if (standard.resolveActivity(pm) != null) return standard;
         for (ComponentName c : TV_SETTINGS) {
-            Intent direct = new Intent().setComponent(c);
-            if (direct.resolveActivity(pm) != null) return direct;
+            // The screen itself looked up: a named one always "resolves", there or not (upstream: a TCL whose
+            // settings app has another main screen opened nothing).
+            try {
+                if (pm.getActivityInfo(c, 0).exported) return new Intent().setComponent(c);
+            } catch (PackageManager.NameNotFoundException ignored) {
+                // Not on this TV: the next one.
+            }
         }
         return standard;
     }
