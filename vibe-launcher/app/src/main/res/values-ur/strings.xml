@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">ہوم پر چینل کیز کو نظر انداز کریں</string>
     <string name="ignore_channel_keys_short">چینل اوپر اور نیچے ہوم اسکرین دکھنے کے دوران کچھ نہیں کرتے، بجائے ڈیوائس کی ٹی وی ایپ کھولنے کے۔</string>
     <string name="remote_buttons">ریموٹ کے بٹن</string>
-    <string name="remote_buttons_short">اپنے ریموٹ کے کسی بٹن کو کسی بھی ایپ میں کرنے کے لیے کوئی کام دیں: ایپ کھولنا، ان پٹ بدلنا یا کوئی عمل۔ دبانے اور دبائے رکھنے کا ہر ایک کا اپنا کام ہو سکتا ہے۔ تیر، OK، واپس، ہوم اور پاور جیسے ہیں ویسے ہی رہتے ہیں۔</string>
+    <string name="remote_buttons_short">اپنے ریموٹ کے کسی بٹن کو کسی بھی ایپ میں کرنے کے لیے کوئی کام دیں: ایپ کھولنا، ان پٹ بدلنا یا کوئی عمل۔ دبانے اور دبائے رکھنے کا ہر ایک کا اپنا کام ہو سکتا ہے۔ تیر، OK، واپس، ہوم اور پاور جیسے ہیں ویسے ہی رہتے ہیں۔ سیٹ کیا گیا بٹن ہر جگہ اپنا معمول کا کام کرنا چھوڑ دیتا ہے، ٹائپ کرتے وقت بھی۔</string>
     <string name="remote_add">بٹن شامل کریں</string>
     <string name="remote_press_it">اپنے ریموٹ کا بٹن دبائیں</string>
     <string name="remote_tv_keeps">کچھ بٹن، جیسے ٹی وی کے اپنے ایپ بٹن، ٹی وی کے ہوتے ہیں اور انہیں سیٹ نہیں کیا جا سکتا۔</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">ریموٹ سروس</string>
     <string name="home_button_adb_note">ADB دستیاب ہو تو ہوم بٹن سیٹ کرنے کے لیے ADB استعمال کرنے کی سفارش کی جاتی ہے۔ رسائی پذیری فیچر ان ڈیوائسز کے لیے ہے جن پر ADB آن نہیں کیا جا سکتا۔</string>
     <string name="adb_found_title">ADB اب کام کرتا ہے</string>
-    <string name="adb_found">اس ڈیوائس پر اب ADB کام کرتا ہے۔ ADB کے ذریعے Vibe Launcher کو ہوم بنا کر رسائی پذیری ہوم بٹن بند کر دیں؟ منسوخ کرنے سے سب کچھ جیسا ہے ویسا رہے گا۔</string>
+    <string name="adb_found">اس ڈیوائس پر اب ADB کام کرتا ہے۔ ADB کے ذریعے Vibe Launcher کو ہوم بنا کر ریموٹ سروس بند کر دیں؟ منسوخ کرنے سے سب کچھ جیسا ہے ویسا رہے گا۔</string>
     <string name="adb_worked_before">Vibe Launcher پہلے اس ڈیوائس پر ADB سے جڑ چکا ہے، اس لیے غالباً یہ صرف بند ہے۔ ڈیولپر کے اختیارات میں ڈیبگنگ دوبارہ آن کریں۔</string>
-    <string name="home_button_anyway">پھر بھی ہوم بٹن استعمال کریں</string>
+    <string name="home_button_anyway">پھر بھی ریموٹ سروس استعمال کریں</string>
     <string name="home_key_agree">متفق ہوں</string>
     <string name="home_key_steps">اس کے بعد: کھلنے والی فہرست میں “%1$s” منتخب کریں، اسے آن کریں، پھر ہوم دبائیں۔</string>
     <string name="home_key_steps_settings">اگلا: اس ڈیوائس میں رسائی پذیری کی ترتیبات تک سیدھا راستہ نہیں، اس لیے Android کی ترتیبات کھلیں گی۔ وہاں ڈیوائس کی ترجیحات &gt; رسائی پذیری میں جائیں، “%1$s” چنیں، آن کریں، پھر ہوم دبائیں۔</string>

@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Ignora i tasti canale nella Home</string>
     <string name="ignore_channel_keys_short">Canale su e giù non fanno nulla mentre è visibile la Home, invece di aprire l\'app TV del dispositivo.</string>
     <string name="remote_buttons">Tasti del telecomando</string>
-    <string name="remote_buttons_short">Dai a un tasto del telecomando qualcosa da fare in qualsiasi app: aprire un\'app, cambiare ingresso o un\'azione. La pressione e la pressione prolungata possono avere ciascuna la propria. Le frecce, OK, Indietro, Home e accensione restano come sono.</string>
+    <string name="remote_buttons_short">Dai a un tasto del telecomando qualcosa da fare in qualsiasi app: aprire un\'app, cambiare ingresso o un\'azione. La pressione e la pressione prolungata possono avere ciascuna la propria. Le frecce, OK, Indietro, Home e accensione restano come sono. Un tasto configurato smette di fare il suo lavoro abituale ovunque, anche quando scrivi.</string>
     <string name="remote_add">Aggiungi un tasto</string>
     <string name="remote_press_it">Premi il tasto sul telecomando</string>
     <string name="remote_tv_keeps">Alcuni tasti, come i tasti delle app propri del TV, appartengono al TV e non possono essere configurati.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Servizio telecomando</string>
     <string name="home_button_adb_note">Quando è disponibile, è consigliato usare ADB per impostare il tasto Home. La funzione di accessibilità è per i dispositivi in cui ADB non si può attivare.</string>
     <string name="adb_found_title">ADB ora funziona</string>
-    <string name="adb_found">ADB ora funziona su questo dispositivo. Rendere Vibe Launcher la Home tramite ADB e disattivare il tasto Home di accessibilità? Annulla lascia tutto com\'è.</string>
+    <string name="adb_found">ADB ora funziona su questo dispositivo. Rendere Vibe Launcher la Home tramite ADB e disattivare il servizio telecomando? Annulla lascia tutto com\'è.</string>
     <string name="adb_worked_before">Vibe Launcher si è già collegato ad ADB su questo dispositivo, quindi probabilmente è solo disattivato. Riattiva il debug nelle Opzioni sviluppatore.</string>
-    <string name="home_button_anyway">Usa comunque il tasto Home</string>
+    <string name="home_button_anyway">Usa comunque il servizio telecomando</string>
     <string name="home_key_agree">Accetto</string>
     <string name="home_key_steps">Poi: nell\'elenco che si apre, scegli «%1$s», attivalo e premi Home.</string>
     <string name="home_key_steps_settings">Poi: questo dispositivo non ha un accesso diretto alle impostazioni di accessibilità, quindi si aprono le impostazioni di Android. Lì vai su Preferenze dispositivo &gt; Accessibilità, scegli «%1$s», attivalo e premi Home.</string>

@@ -757,6 +757,8 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         remoteDo = intent == null ? null : intent.getStringExtra(RemoteButtons.EXTRA);
+        // Home is showing under one of its menus or windows: not done, rather than later when that closes.
+        if (started && !hasWindowFocus()) remoteDo = null;
         // The power-on one leaves Home as it was, and so does a remote button's.
         boolean pressed = intent != null && intent.hasCategory(Intent.CATEGORY_HOME)
                 && !intent.getBooleanExtra(PowerOnHome.EXTRA, false) && remoteDo == null;
@@ -914,6 +916,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     protected void onStop() {
         super.onStop();
         started = false;
+        remoteDo = null;   // Home left before it could do what a remote button asked: not the next time it shows
         wallpaperVideo.letGo();   // the decoder is the app's that's in front now
         // With the Remote service on, the process stays in the foreground: Android says memory is running low
         // once, often while Home is still in front (which keeps its tiles), and again only when the level changes.
@@ -2861,7 +2864,7 @@ public class MainActivity extends Activity implements AppAdapter.TileListener {
     }
 
     /**
-     * Home at power-on on, with neither Home nor the Home button service to do it (HomeButtonLink.powerOnNeedsIt):
+     * Home at power-on on, with neither Home nor the Remote service to do it (HomeButtonLink.powerOnNeedsIt):
      * once, the service offered, saying why; Settings > General offers it again whenever the setting is turned on.
      */
     private void askPowerOnServiceOnce() {

@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Csatornagombok figyelmen kívül hagyása a kezdőképernyőn</string>
     <string name="ignore_channel_keys_short">A Csatorna fel és le nem csinál semmit, amíg a kezdőképernyő látszik, ahelyett, hogy megnyitná az eszköz TV-alkalmazását.</string>
     <string name="remote_buttons">Távirányító gombjai</string>
-    <string name="remote_buttons_short">Adjon a távirányító egy gombjának feladatot bármely alkalmazásban: alkalmazás megnyitása, bemenet váltása vagy egy művelet. A megnyomásnak és a nyomva tartásnak külön-külön is lehet sajátja. A nyilak, az OK, a Vissza, a Kezdőlap és a bekapcsológomb marad, ahogy van.</string>
+    <string name="remote_buttons_short">Adjon a távirányító egy gombjának feladatot bármely alkalmazásban: alkalmazás megnyitása, bemenet váltása vagy egy művelet. A megnyomásnak és a nyomva tartásnak külön-külön is lehet sajátja. A nyilak, az OK, a Vissza, a Kezdőlap és a bekapcsológomb marad, ahogy van. A beállított gomb sehol sem végzi tovább a szokásos dolgát, gépeléskor sem.</string>
     <string name="remote_add">Gomb hozzáadása</string>
     <string name="remote_press_it">Nyomja meg a gombot a távirányítón</string>
     <string name="remote_tv_keeps">Egyes gombok, például a tévé saját alkalmazásgombjai, a tévéhez tartoznak, és nem állíthatók be.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Távirányító-szolgáltatás</string>
     <string name="home_button_adb_note">Ha elérhető, a Kezdőlap gombot ajánlott ADB-vel beállítani. A kisegítő funkció azoknak az eszközöknek szól, amelyeken az ADB nem kapcsolható be.</string>
     <string name="adb_found_title">Az ADB most működik</string>
-    <string name="adb_found">Az ADB most működik ezen az eszközön. Legyen a Vibe Launcher a kezdőképernyő ADB-n keresztül, és kapcsoljam ki a kisegítő Kezdőlap gombot? A Mégse mindent úgy hagy.</string>
+    <string name="adb_found">Az ADB most működik ezen az eszközön. Legyen a Vibe Launcher a kezdőképernyő ADB-n keresztül, és kapcsoljam ki a távirányító-szolgáltatást? A Mégse mindent úgy hagy.</string>
     <string name="adb_worked_before">A Vibe Launcher korábban már csatlakozott az eszköz ADB-jéhez, így valószínűleg csak ki van kapcsolva. Kapcsolja be újra a hibakeresést a Fejlesztői beállításokban.</string>
-    <string name="home_button_anyway">Kezdőlap gomb használata mégis</string>
+    <string name="home_button_anyway">Távirányító-szolgáltatás használata mégis</string>
     <string name="home_key_agree">Elfogadom</string>
     <string name="home_key_steps">Ezután: a megnyíló listában válassza ki ezt: „%1$s”, kapcsolja be, majd nyomja meg a Kezdőképernyő gombot.</string>
     <string name="home_key_steps_settings">Következik: ezen az eszközön nincs közvetlen út a kisegítő beállításokhoz, ezért az Android beállításai nyílnak meg. Ott lépjen az Eszközbeállítások &gt; Kisegítő lehetőségek pontra, válassza a(z) „%1$s” elemet, kapcsolja be, majd nyomja meg a Kezdőlap gombot.</string>

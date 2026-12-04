@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">በመነሻ ላይ የቻናል ቁልፎችን ችላ በል</string>
     <string name="ignore_channel_keys_short">Home በሚታይበት ጊዜ የቻናል ላይ እና ታች ምንም አያደርጉም፣ የመሣሪያውን የቲቪ መተግበሪያ ከመክፈት ይልቅ።</string>
     <string name="remote_buttons">የሪሞት አዝራሮች</string>
-    <string name="remote_buttons_short">በሪሞትዎ ላይ ላለ አዝራር በማንኛውም መተግበሪያ ውስጥ የሚሠራ ነገር ይስጡት፦ መተግበሪያ መክፈት፣ ግቤት መቀየር ወይም ድርጊት። መጫን እና ይዞ መቆየት እያንዳንዳቸው የራሳቸው ሊኖራቸው ይችላል። ቀስቶቹ፣ OK፣ ተመለስ፣ መነሻ እና ኃይል እንዳሉ ይቆያሉ።</string>
+    <string name="remote_buttons_short">በሪሞትዎ ላይ ላለ አዝራር በማንኛውም መተግበሪያ ውስጥ የሚሠራ ነገር ይስጡት፦ መተግበሪያ መክፈት፣ ግቤት መቀየር ወይም ድርጊት። መጫን እና ይዞ መቆየት እያንዳንዳቸው የራሳቸው ሊኖራቸው ይችላል። ቀስቶቹ፣ OK፣ ተመለስ፣ መነሻ እና ኃይል እንዳሉ ይቆያሉ። ያዋቀሩት አዝራር በየትኛውም ቦታ፣ ሲጽፉም ጭምር፣ የተለመደ ሥራውን አይሠራም።</string>
     <string name="remote_add">አዝራር አክል</string>
     <string name="remote_press_it">በሪሞትዎ ላይ ያለውን አዝራር ይጫኑ</string>
     <string name="remote_tv_keeps">አንዳንድ አዝራሮች፣ ለምሳሌ የቲቪው የራሱ የመተግበሪያ አዝራሮች፣ የቲቪው ናቸው እና ሊዘጋጁ አይችሉም።</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">የሪሞት አገልግሎት</string>
     <string name="home_button_adb_note">ሲገኝ የHome አዝራሩን በADB ማዘጋጀት ይመከራል። የተደራሽነት ባህሪው ADB ሊበራባቸው ለማይችሉ መሣሪያዎች ነው።</string>
     <string name="adb_found_title">ADB አሁን ይሰራል</string>
-    <string name="adb_found">ADB አሁን በዚህ መሣሪያ ላይ ይሰራል። በADB በኩል Vibe Launcherን Home ላድርግና የተደራሽነት Home አዝራሩን ላጥፋ? ሰርዝ ሁሉንም እንዳለ ይተዋል።</string>
+    <string name="adb_found">ADB አሁን በዚህ መሣሪያ ላይ ይሰራል። በADB በኩል Vibe Launcherን Home ላድርግና የሪሞት አገልግሎቱን ላጥፋ? ሰርዝ ሁሉንም እንዳለ ይተዋል።</string>
     <string name="adb_worked_before">Vibe Launcher ከዚህ በፊት በዚህ መሣሪያ ላይ ከADB ጋር ተገናኝቷል፣ ስለዚህ ምናልባት ጠፍቶ ብቻ ነው። በገንቢ አማራጮች ውስጥ ማረምን መልሰው ያብሩ።</string>
-    <string name="home_button_anyway">ቢሆንም የHome አዝራሩን ተጠቀም</string>
+    <string name="home_button_anyway">ቢሆንም የሪሞት አገልግሎቱን ተጠቀም</string>
     <string name="home_key_agree">እስማማለሁ</string>
     <string name="home_key_steps">ቀጥሎ፦ በሚከፈተው ዝርዝር ውስጥ “%1$s”ን ይምረጡ፣ ያብሩት፣ ከዚያ መነሻን ይጫኑ።</string>
     <string name="home_key_steps_settings">ቀጣይ፦ ይህ መሣሪያ ወደ ተደራሽነት ቅንብሮች ቀጥታ መንገድ የለውም፣ ስለዚህ የAndroid ቅንብሮች ይከፈታሉ። እዚያ ወደ የመሣሪያ ምርጫዎች &gt; ተደራሽነት ይሂዱ፣ “%1$s”ን ይምረጡ፣ ያብሩት፣ ከዚያ Home ይጫኑ።</string>

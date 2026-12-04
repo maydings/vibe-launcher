@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Ignoră tastele de canal pe ecranul de pornire</string>
     <string name="ignore_channel_keys_short">Canal sus și jos nu fac nimic cât timp e afișat ecranul Acasă, în loc să deschidă aplicația TV a dispozitivului.</string>
     <string name="remote_buttons">Butoanele telecomenzii</string>
-    <string name="remote_buttons_short">Dați unui buton de pe telecomandă ceva de făcut în orice aplicație: deschiderea unei aplicații, schimbarea intrării sau o acțiune. Apăsarea și apăsarea lungă pot avea fiecare propria acțiune. Săgețile, OK, Înapoi, Acasă și alimentarea rămân cum sunt.</string>
+    <string name="remote_buttons_short">Dați unui buton de pe telecomandă ceva de făcut în orice aplicație: deschiderea unei aplicații, schimbarea intrării sau o acțiune. Apăsarea și apăsarea lungă pot avea fiecare propria acțiune. Săgețile, OK, Înapoi, Acasă și alimentarea rămân cum sunt. Un buton configurat nu își mai face treaba obișnuită nicăieri, nici la tastare.</string>
     <string name="remote_add">Adăugați un buton</string>
     <string name="remote_press_it">Apăsați butonul de pe telecomandă</string>
     <string name="remote_tv_keeps">Unele butoane, cum ar fi butoanele de aplicații proprii ale televizorului, aparțin televizorului și nu pot fi configurate.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Serviciu telecomandă</string>
     <string name="home_button_adb_note">Când este disponibil, se recomandă folosirea ADB pentru a seta butonul Acasă. Funcția de accesibilitate este pentru dispozitivele pe care ADB nu poate fi activat.</string>
     <string name="adb_found_title">ADB funcționează acum</string>
-    <string name="adb_found">ADB funcționează acum pe acest dispozitiv. Faci Vibe Launcher ecranul Acasă prin ADB și oprești butonul Acasă de accesibilitate? Anulează lasă totul așa cum este.</string>
+    <string name="adb_found">ADB funcționează acum pe acest dispozitiv. Faci Vibe Launcher ecranul Acasă prin ADB și oprești serviciul telecomandă? Anulează lasă totul așa cum este.</string>
     <string name="adb_worked_before">Vibe Launcher s-a mai conectat la ADB pe acest dispozitiv, deci probabil e doar oprit. Reactivează depanarea în Opțiuni dezvoltator.</string>
-    <string name="home_button_anyway">Folosește totuși butonul Acasă</string>
+    <string name="home_button_anyway">Folosește totuși serviciul telecomandă</string>
     <string name="home_key_agree">Sunt de acord</string>
     <string name="home_key_steps">Apoi: în lista care se deschide, alegeți „%1$s”, activați-l și apăsați Acasă.</string>
     <string name="home_key_steps_settings">Urmează: acest dispozitiv nu are o cale directă spre setările de accesibilitate, așa că se deschid setările Android. Acolo mergi la Preferințe dispozitiv &gt; Accesibilitate, alege „%1$s”, activează-l, apoi apasă Acasă.</string>

@@ -272,7 +272,7 @@
     <string name="ignore_channel_keys">Ignore Channel keys on Home</string>
     <string name="ignore_channel_keys_short">Channel Up and Down do nothing while Home is showing, instead of opening the device\'s own TV app.</string>
     <string name="remote_buttons">Remote buttons</string>
-    <string name="remote_buttons_short">Give a button on your remote something to do in any app: open an app, switch input, or an action. A press and a hold can each have their own. The arrows, OK, Back, Home and power stay as they are.</string>
+    <string name="remote_buttons_short">Give a button on your remote something to do in any app: open an app, switch input, or an action. A press and a hold can each have their own. The arrows, OK, Back, Home and power stay as they are. A button you set up stops doing its usual job everywhere, typing included.</string>
     <string name="remote_add">Add a button</string>
     <string name="remote_press_it">Press the button on your remote</string>
     <string name="remote_tv_keeps">Some buttons, such as the TV\'s own app buttons, belong to the TV and can\'t be set up.</string>
@@ -298,9 +298,9 @@
     <string name="remote_service">Remote service</string>
     <string name="home_button_adb_note">Using ADB to set the Home button is recommended when it\'s available. The accessibility feature is for devices where ADB can\'t be turned on.</string>
     <string name="adb_found_title">ADB works now</string>
-    <string name="adb_found">ADB works on this device now. Make Vibe Launcher your Home through ADB and turn off the accessibility Home button? Cancel keeps everything as it is.</string>
+    <string name="adb_found">ADB works on this device now. Make Vibe Launcher your Home through ADB and turn off the Remote service? Cancel keeps everything as it is.</string>
     <string name="adb_worked_before">Vibe Launcher has connected to ADB on this device before, so it\'s probably just switched off. Turn debugging back on in Developer options.</string>
-    <string name="home_button_anyway">Use the Home button anyway</string>
+    <string name="home_button_anyway">Use the Remote service anyway</string>
     <string name="home_key_agree">Agree</string>
     <string name="home_key_steps">Next: in the list that opens, choose “%1$s”, turn it on, then press Home.</string>
     <string name="home_key_steps_settings">Next: this device has no direct way to its Accessibility settings, so Android\'s Settings open instead. There, go to Device Preferences &gt; Accessibility, choose “%1$s”, turn it on, then press Home.</string>

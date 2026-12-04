@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Kanaltasten auf dem Startbildschirm ignorieren</string>
     <string name="ignore_channel_keys_short">Kanal hoch und runter tun nichts, während Home angezeigt wird, statt die TV-App des Geräts zu öffnen.</string>
     <string name="remote_buttons">Fernbedienungstasten</string>
-    <string name="remote_buttons_short">Gib einer Taste deiner Fernbedienung in jeder App etwas zu tun: eine App öffnen, den Eingang wechseln oder eine Aktion. Drücken und Halten können je eine eigene haben. Die Pfeile, OK, Zurück, Home und Ein/Aus bleiben, wie sie sind.</string>
+    <string name="remote_buttons_short">Gib einer Taste deiner Fernbedienung in jeder App etwas zu tun: eine App öffnen, den Eingang wechseln oder eine Aktion. Drücken und Halten können je eine eigene haben. Die Pfeile, OK, Zurück, Home und Ein/Aus bleiben, wie sie sind. Eine eingerichtete Taste tut überall nicht mehr, was sie sonst tut, auch beim Tippen.</string>
     <string name="remote_add">Taste hinzufügen</string>
     <string name="remote_press_it">Drücke die Taste auf deiner Fernbedienung</string>
     <string name="remote_tv_keeps">Manche Tasten, etwa die eigenen App-Tasten des Fernsehers, gehören dem Fernseher und lassen sich nicht einrichten.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Fernbedienungsdienst</string>
     <string name="home_button_adb_note">Wenn ADB verfügbar ist, wird empfohlen, die Home-Taste darüber einzurichten. Die Bedienungshilfe ist für Geräte, auf denen sich ADB nicht einschalten lässt.</string>
     <string name="adb_found_title">ADB funktioniert jetzt</string>
-    <string name="adb_found">ADB funktioniert jetzt auf diesem Gerät. Vibe Launcher über ADB zu Home machen und die Home-Taste per Bedienungshilfe ausschalten? Abbrechen lässt alles, wie es ist.</string>
+    <string name="adb_found">ADB funktioniert jetzt auf diesem Gerät. Vibe Launcher über ADB zu Home machen und den Fernbedienungsdienst ausschalten? Abbrechen lässt alles, wie es ist.</string>
     <string name="adb_worked_before">Vibe Launcher war auf diesem Gerät schon mit ADB verbunden, es ist also wahrscheinlich nur ausgeschaltet. Schalte das Debugging in den Entwickleroptionen wieder ein.</string>
-    <string name="home_button_anyway">Home-Taste trotzdem verwenden</string>
+    <string name="home_button_anyway">Fernbedienungsdienst trotzdem verwenden</string>
     <string name="home_key_agree">Zustimmen</string>
     <string name="home_key_steps">Als Nächstes: Wähle in der Liste, die sich öffnet, „%1$s“, schalte es ein und drücke dann Home.</string>
     <string name="home_key_steps_settings">Als Nächstes: Dieses Gerät bietet keinen direkten Weg zu den Bedienungshilfen, daher öffnen sich die Android-Einstellungen. Geh dort zu Geräteeinstellungen &gt; Bedienungshilfen, wähle „%1$s“, schalte es ein und drück dann Home.</string>

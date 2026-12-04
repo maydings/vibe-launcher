@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Ignorovať tlačidlá kanálov na ploche</string>
     <string name="ignore_channel_keys_short">Kanál hore a dole nerobia nič, kým je zobrazená domovská obrazovka, namiesto otvorenia TV aplikácie zariadenia.</string>
     <string name="remote_buttons">Tlačidlá ovládača</string>
-    <string name="remote_buttons_short">Dajte tlačidlu na ovládači niečo na prácu v ľubovoľnej aplikácii: otvoriť aplikáciu, prepnúť vstup alebo akciu. Stlačenie aj podržanie môžu mať každé svoje. Šípky, OK, Späť, Domov a napájanie zostávajú, ako sú.</string>
+    <string name="remote_buttons_short">Dajte tlačidlu na ovládači niečo na prácu v ľubovoľnej aplikácii: otvoriť aplikáciu, prepnúť vstup alebo akciu. Stlačenie aj podržanie môžu mať každé svoje. Šípky, OK, Späť, Domov a napájanie zostávajú, ako sú. Nastavené tlačidlo prestane všade robiť svoju bežnú prácu, aj pri písaní.</string>
     <string name="remote_add">Pridať tlačidlo</string>
     <string name="remote_press_it">Stlačte tlačidlo na ovládači</string>
     <string name="remote_tv_keeps">Niektoré tlačidlá, napríklad vlastné tlačidlá aplikácií televízora, patria televízoru a nedajú sa nastaviť.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Služba ovládača</string>
     <string name="home_button_adb_note">Ak je ADB k dispozícii, odporúčame nastaviť tlačidlo Domov cez neho. Funkcia dostupnosti je pre zariadenia, kde ADB nejde zapnúť.</string>
     <string name="adb_found_title">ADB teraz funguje</string>
-    <string name="adb_found">ADB na tomto zariadení teraz funguje. Nastaviť cez ADB Vibe Launcher ako domovskú obrazovku a vypnúť tlačidlo Domov cez dostupnosť? Zrušiť nechá všetko tak, ako je.</string>
+    <string name="adb_found">ADB na tomto zariadení teraz funguje. Nastaviť cez ADB Vibe Launcher ako domovskú obrazovku a vypnúť službu ovládača? Zrušiť nechá všetko tak, ako je.</string>
     <string name="adb_worked_before">Vibe Launcher sa na tomto zariadení k ADB už predtým pripojil, takže je asi len vypnuté. Znova zapnite ladenie v Možnostiach pre vývojárov.</string>
-    <string name="home_button_anyway">Aj tak použiť tlačidlo Domov</string>
+    <string name="home_button_anyway">Aj tak použiť službu ovládača</string>
     <string name="home_key_agree">Súhlasím</string>
     <string name="home_key_steps">Ďalej: v zozname, ktorý sa otvorí, vyberte „%1$s“, zapnite ho a stlačte Domov.</string>
     <string name="home_key_steps_settings">Ďalej: toto zariadenie nemá priamu cestu do nastavení dostupnosti, takže sa otvoria nastavenia Androidu. Tam prejdite do Predvoľby zariadenia &gt; Dostupnosť, vyberte „%1$s“, zapnite ju a stlačte Domov.</string>

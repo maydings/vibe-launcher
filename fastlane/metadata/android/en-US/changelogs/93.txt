@@ -1,0 +1,4 @@
+* Remote buttons: leaving Settings while it asks for a button no longer swallows the next button you press in another app.
+* Remote buttons: a button set to Vibe Launcher's settings, the input list or the screensaver, pressed while a menu is open on Home, no longer acts later when the menu closes.
+* The Remote buttons description now says that a button you set up stops doing its usual job everywhere, typing included.
+* Two messages that still called the Remote service the accessibility Home button now use its name.

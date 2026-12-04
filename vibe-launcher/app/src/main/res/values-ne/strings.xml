@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">होममा च्यानल कीहरू बेवास्ता गर्नुहोस्</string>
     <string name="ignore_channel_keys_short">होम देखिँदा च्यानल माथि र तल केही गर्दैनन्, यन्त्रको टिभी एप खोल्नुको सट्टा।</string>
     <string name="remote_buttons">रिमोटका बटनहरू</string>
-    <string name="remote_buttons_short">आफ्नो रिमोटको बटनलाई जुनसुकै एपमा गर्नका लागि केही काम दिनुहोस्: एप खोल्ने, इनपुट बदल्ने वा कुनै कार्य। थिच्दा र थिचिराख्दा छुट्टाछुट्टै काम हुन सक्छ। तीरहरू, OK, पछाडि, होम र पावर जस्ताको तस्तै रहन्छन्।</string>
+    <string name="remote_buttons_short">आफ्नो रिमोटको बटनलाई जुनसुकै एपमा गर्नका लागि केही काम दिनुहोस्: एप खोल्ने, इनपुट बदल्ने वा कुनै कार्य। थिच्दा र थिचिराख्दा छुट्टाछुट्टै काम हुन सक्छ। तीरहरू, OK, पछाडि, होम र पावर जस्ताको तस्तै रहन्छन्। सेट गरिएको बटनले जहाँ पनि आफ्नो सामान्य काम गर्न छोड्छ, टाइप गर्दा पनि।</string>
     <string name="remote_add">बटन थप्नुहोस्</string>
     <string name="remote_press_it">आफ्नो रिमोटको बटन थिच्नुहोस्</string>
     <string name="remote_tv_keeps">केही बटनहरू, जस्तै टिभीका आफ्नै एप बटनहरू, टिभीका हुन् र सेट गर्न सकिँदैन।</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">रिमोट सेवा</string>
     <string name="home_button_adb_note">ADB उपलब्ध हुँदा होम बटन सेट गर्न ADB प्रयोग गर्न सिफारिस गरिन्छ। पहुँच सुविधा ADB सक्रिय गर्न नसकिने यन्त्रहरूका लागि हो।</string>
     <string name="adb_found_title">ADB अब चल्छ</string>
-    <string name="adb_found">यो यन्त्रमा अब ADB चल्छ। ADB मार्फत Vibe Launcher लाई होम बनाएर पहुँच होम बटन बन्द गर्ने? रद्द गर्दा सबै जस्ताको तस्तै रहन्छ।</string>
+    <string name="adb_found">यो यन्त्रमा अब ADB चल्छ। ADB मार्फत Vibe Launcher लाई होम बनाएर रिमोट सेवा बन्द गर्ने? रद्द गर्दा सबै जस्ताको तस्तै रहन्छ।</string>
     <string name="adb_worked_before">Vibe Launcher पहिले यो यन्त्रमा ADB सँग जोडिएको छ, त्यसैले सम्भवतः यो बन्द मात्र छ। विकासकर्ता विकल्पहरूमा डिबगिङ फेरि सक्रिय गर्नुहोस्।</string>
-    <string name="home_button_anyway">जे भए पनि होम बटन प्रयोग गर्नुहोस्</string>
+    <string name="home_button_anyway">जे भए पनि रिमोट सेवा प्रयोग गर्नुहोस्</string>
     <string name="home_key_agree">सहमत छु</string>
     <string name="home_key_steps">त्यसपछि: खुल्ने सूचीमा “%1$s” छान्नुहोस्, सक्रिय गर्नुहोस्, अनि होम थिच्नुहोस्।</string>
     <string name="home_key_steps_settings">अर्को: यो यन्त्रमा पहुँच सेटिङसम्म सीधा बाटो छैन, त्यसैले Android का सेटिङहरू खुल्छन्। त्यहाँ यन्त्रका प्राथमिकताहरू &gt; पहुँचमा जानुहोस्, “%1$s” छान्नुहोस्, सक्रिय गर्नुहोस्, अनि होम थिच्नुहोस्।</string>

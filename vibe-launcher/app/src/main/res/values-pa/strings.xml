@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">ਹੋਮ \'ਤੇ ਚੈਨਲ ਕੁੰਜੀਆਂ ਨੂੰ ਅਣਡਿੱਠ ਕਰੋ</string>
     <string name="ignore_channel_keys_short">ਹੋਮ ਦਿਸਣ ਦੌਰਾਨ ਚੈਨਲ ਉੱਪਰ ਅਤੇ ਹੇਠਾਂ ਕੁਝ ਨਹੀਂ ਕਰਦੇ, ਡਿਵਾਈਸ ਦੀ ਟੀਵੀ ਐਪ ਖੋਲ੍ਹਣ ਦੀ ਬਜਾਏ।</string>
     <string name="remote_buttons">ਰਿਮੋਟ ਦੇ ਬਟਨ</string>
-    <string name="remote_buttons_short">ਆਪਣੇ ਰਿਮੋਟ ਦੇ ਕਿਸੇ ਬਟਨ ਨੂੰ ਕਿਸੇ ਵੀ ਐਪ ਵਿੱਚ ਕਰਨ ਲਈ ਕੋਈ ਕੰਮ ਦਿਓ: ਐਪ ਖੋਲ੍ਹਣੀ, ਇਨਪੁੱਟ ਬਦਲਣਾ ਜਾਂ ਕੋਈ ਕਾਰਵਾਈ। ਦਬਾਉਣ ਅਤੇ ਦਬਾ ਕੇ ਰੱਖਣ ਦਾ ਹਰੇਕ ਦਾ ਆਪਣਾ ਕੰਮ ਹੋ ਸਕਦਾ ਹੈ। ਤੀਰ, OK, ਪਿੱਛੇ, ਹੋਮ ਅਤੇ ਪਾਵਰ ਜਿਵੇਂ ਹਨ ਉਵੇਂ ਹੀ ਰਹਿੰਦੇ ਹਨ।</string>
+    <string name="remote_buttons_short">ਆਪਣੇ ਰਿਮੋਟ ਦੇ ਕਿਸੇ ਬਟਨ ਨੂੰ ਕਿਸੇ ਵੀ ਐਪ ਵਿੱਚ ਕਰਨ ਲਈ ਕੋਈ ਕੰਮ ਦਿਓ: ਐਪ ਖੋਲ੍ਹਣੀ, ਇਨਪੁੱਟ ਬਦਲਣਾ ਜਾਂ ਕੋਈ ਕਾਰਵਾਈ। ਦਬਾਉਣ ਅਤੇ ਦਬਾ ਕੇ ਰੱਖਣ ਦਾ ਹਰੇਕ ਦਾ ਆਪਣਾ ਕੰਮ ਹੋ ਸਕਦਾ ਹੈ। ਤੀਰ, OK, ਪਿੱਛੇ, ਹੋਮ ਅਤੇ ਪਾਵਰ ਜਿਵੇਂ ਹਨ ਉਵੇਂ ਹੀ ਰਹਿੰਦੇ ਹਨ। ਸੈੱਟ ਕੀਤਾ ਬਟਨ ਹਰ ਥਾਂ ਆਪਣਾ ਆਮ ਕੰਮ ਕਰਨਾ ਬੰਦ ਕਰ ਦਿੰਦਾ ਹੈ, ਟਾਈਪ ਕਰਦੇ ਸਮੇਂ ਵੀ।</string>
     <string name="remote_add">ਬਟਨ ਜੋੜੋ</string>
     <string name="remote_press_it">ਆਪਣੇ ਰਿਮੋਟ ਦਾ ਬਟਨ ਦਬਾਓ</string>
     <string name="remote_tv_keeps">ਕੁਝ ਬਟਨ, ਜਿਵੇਂ ਟੀਵੀ ਦੇ ਆਪਣੇ ਐਪ ਬਟਨ, ਟੀਵੀ ਦੇ ਹੁੰਦੇ ਹਨ ਅਤੇ ਸੈੱਟ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕਦੇ।</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">ਰਿਮੋਟ ਸੇਵਾ</string>
     <string name="home_button_adb_note">ADB ਉਪਲਬਧ ਹੋਵੇ ਤਾਂ ਹੋਮ ਬਟਨ ਸੈੱਟ ਕਰਨ ਲਈ ADB ਵਰਤਣ ਦੀ ਸਲਾਹ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ। ਪਹੁੰਚਯੋਗਤਾ ਵਿਸ਼ੇਸ਼ਤਾ ਉਨ੍ਹਾਂ ਡਿਵਾਈਸਾਂ ਲਈ ਹੈ ਜਿੱਥੇ ADB ਚਾਲੂ ਨਹੀਂ ਹੋ ਸਕਦਾ।</string>
     <string name="adb_found_title">ADB ਹੁਣ ਚੱਲਦਾ ਹੈ</string>
-    <string name="adb_found">ਇਸ ਡਿਵਾਈਸ \'ਤੇ ਹੁਣ ADB ਚੱਲਦਾ ਹੈ। ADB ਰਾਹੀਂ Vibe Launcher ਨੂੰ ਹੋਮ ਬਣਾ ਕੇ ਪਹੁੰਚਯੋਗਤਾ ਹੋਮ ਬਟਨ ਬੰਦ ਕਰੀਏ? ਰੱਦ ਕਰਨ ਨਾਲ ਸਭ ਕੁਝ ਜਿਵੇਂ ਹੈ ਉਵੇਂ ਰਹੇਗਾ।</string>
+    <string name="adb_found">ਇਸ ਡਿਵਾਈਸ \'ਤੇ ਹੁਣ ADB ਚੱਲਦਾ ਹੈ। ADB ਰਾਹੀਂ Vibe Launcher ਨੂੰ ਹੋਮ ਬਣਾ ਕੇ ਰਿਮੋਟ ਸੇਵਾ ਬੰਦ ਕਰੀਏ? ਰੱਦ ਕਰਨ ਨਾਲ ਸਭ ਕੁਝ ਜਿਵੇਂ ਹੈ ਉਵੇਂ ਰਹੇਗਾ।</string>
     <string name="adb_worked_before">Vibe Launcher ਪਹਿਲਾਂ ਇਸ ਡਿਵਾਈਸ \'ਤੇ ADB ਨਾਲ ਜੁੜ ਚੁੱਕਾ ਹੈ, ਇਸ ਲਈ ਇਹ ਸ਼ਾਇਦ ਬੱਸ ਬੰਦ ਹੈ। ਵਿਕਾਸਕਾਰ ਵਿਕਲਪਾਂ ਵਿੱਚ ਡੀਬੱਗਿੰਗ ਦੁਬਾਰਾ ਚਾਲੂ ਕਰੋ।</string>
-    <string name="home_button_anyway">ਫਿਰ ਵੀ ਹੋਮ ਬਟਨ ਵਰਤੋ</string>
+    <string name="home_button_anyway">ਫਿਰ ਵੀ ਰਿਮੋਟ ਸੇਵਾ ਵਰਤੋ</string>
     <string name="home_key_agree">ਸਹਿਮਤ ਹਾਂ</string>
     <string name="home_key_steps">ਅੱਗੇ: ਖੁੱਲ੍ਹਣ ਵਾਲੀ ਸੂਚੀ ਵਿੱਚ “%1$s” ਚੁਣੋ, ਇਸਨੂੰ ਚਾਲੂ ਕਰੋ, ਫਿਰ ਹੋਮ ਦਬਾਓ।</string>
     <string name="home_key_steps_settings">ਅੱਗੇ: ਇਸ ਡਿਵਾਈਸ ਵਿੱਚ ਪਹੁੰਚਯੋਗਤਾ ਸੈਟਿੰਗਾਂ ਤੱਕ ਸਿੱਧਾ ਰਾਹ ਨਹੀਂ, ਇਸ ਲਈ Android ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਖੁੱਲ੍ਹਣਗੀਆਂ। ਉੱਥੇ ਡਿਵਾਈਸ ਤਰਜੀਹਾਂ &gt; ਪਹੁੰਚਯੋਗਤਾ ਵਿੱਚ ਜਾਓ, “%1$s” ਚੁਣੋ, ਚਾਲੂ ਕਰੋ, ਫਿਰ ਹੋਮ ਦਬਾਓ।</string>

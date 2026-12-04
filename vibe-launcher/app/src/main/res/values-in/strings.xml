@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Abaikan tombol saluran di Beranda</string>
     <string name="ignore_channel_keys_short">Channel atas dan bawah tidak melakukan apa-apa saat Beranda tampil, alih-alih membuka aplikasi TV perangkat.</string>
     <string name="remote_buttons">Tombol remote</string>
-    <string name="remote_buttons_short">Beri tombol di remote Anda sesuatu untuk dilakukan di aplikasi apa pun: membuka aplikasi, mengganti input, atau suatu tindakan. Tekan dan tahan masing-masing bisa punya tindakannya sendiri. Panah, OK, Kembali, Beranda, dan daya tetap seperti adanya.</string>
+    <string name="remote_buttons_short">Beri tombol di remote Anda sesuatu untuk dilakukan di aplikasi apa pun: membuka aplikasi, mengganti input, atau suatu tindakan. Tekan dan tahan masing-masing bisa punya tindakannya sendiri. Panah, OK, Kembali, Beranda, dan daya tetap seperti adanya. Tombol yang Anda atur berhenti melakukan tugas biasanya di mana pun, termasuk saat mengetik.</string>
     <string name="remote_add">Tambahkan tombol</string>
     <string name="remote_press_it">Tekan tombol di remote Anda</string>
     <string name="remote_tv_keeps">Beberapa tombol, seperti tombol aplikasi bawaan TV, adalah milik TV dan tidak dapat diatur.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Layanan remote</string>
     <string name="home_button_adb_note">Jika tersedia, sebaiknya gunakan ADB untuk menyetel tombol Beranda. Fitur aksesibilitas ditujukan untuk perangkat yang ADB-nya tidak bisa diaktifkan.</string>
     <string name="adb_found_title">ADB berfungsi sekarang</string>
-    <string name="adb_found">ADB sekarang berfungsi di perangkat ini. Jadikan Vibe Launcher Beranda lewat ADB dan matikan tombol Beranda aksesibilitas? Batal membiarkan semuanya apa adanya.</string>
+    <string name="adb_found">ADB sekarang berfungsi di perangkat ini. Jadikan Vibe Launcher Beranda lewat ADB dan matikan layanan remote? Batal membiarkan semuanya apa adanya.</string>
     <string name="adb_worked_before">Vibe Launcher pernah terhubung ke ADB di perangkat ini, jadi kemungkinan hanya dimatikan. Aktifkan lagi debug di Opsi developer.</string>
-    <string name="home_button_anyway">Tetap gunakan tombol Beranda</string>
+    <string name="home_button_anyway">Tetap gunakan layanan remote</string>
     <string name="home_key_agree">Setuju</string>
     <string name="home_key_steps">Berikutnya: di daftar yang terbuka, pilih “%1$s”, aktifkan, lalu tekan Beranda.</string>
     <string name="home_key_steps_settings">Berikutnya: perangkat ini tidak punya jalan langsung ke setelan aksesibilitas, jadi Setelan Android yang terbuka. Di sana, buka Preferensi Perangkat &gt; Aksesibilitas, pilih “%1$s”, aktifkan, lalu tekan Beranda.</string>

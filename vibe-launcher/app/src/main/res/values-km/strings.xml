@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">មិនអើពើគ្រាប់ចុចប៉ុស្តិ៍នៅលើទំព័រដើម</string>
     <string name="ignore_channel_keys_short">ប៉ុស្តិ៍ឡើង និងចុះ មិនធ្វើអ្វីទេ ពេលកំពុងបង្ហាញ Home ជំនួសឱ្យការបើកកម្មវិធីទូរទស្សន៍របស់ឧបករណ៍។</string>
     <string name="remote_buttons">ប៊ូតុងតេឡេបញ្ជា</string>
-    <string name="remote_buttons_short">ផ្តល់ឱ្យប៊ូតុងមួយនៅលើតេឡេបញ្ជារបស់អ្នកនូវអ្វីដែលត្រូវធ្វើនៅក្នុងកម្មវិធីណាក៏បាន៖ បើកកម្មវិធី ប្តូរច្រកចូល ឬសកម្មភាពមួយ។ ការចុច និងការចុចឱ្យជាប់អាចមានរបស់វារៀងខ្លួន។ ព្រួញ OK ថយក្រោយ ដើម និងថាមពលនៅដដែល។</string>
+    <string name="remote_buttons_short">ផ្តល់ឱ្យប៊ូតុងមួយនៅលើតេឡេបញ្ជារបស់អ្នកនូវអ្វីដែលត្រូវធ្វើនៅក្នុងកម្មវិធីណាក៏បាន៖ បើកកម្មវិធី ប្តូរច្រកចូល ឬសកម្មភាពមួយ។ ការចុច និងការចុចឱ្យជាប់អាចមានរបស់វារៀងខ្លួន។ ព្រួញ OK ថយក្រោយ ដើម និងថាមពលនៅដដែល។ ប៊ូតុងដែលអ្នកកំណត់ឈប់ធ្វើការងារធម្មតារបស់វានៅគ្រប់ទីកន្លែង រួមទាំងពេលវាយអក្សរ។</string>
     <string name="remote_add">បន្ថែមប៊ូតុង</string>
     <string name="remote_press_it">ចុចប៊ូតុងនៅលើតេឡេបញ្ជារបស់អ្នក</string>
     <string name="remote_tv_keeps">ប៊ូតុងខ្លះ ដូចជាប៊ូតុងកម្មវិធីផ្ទាល់របស់ទូរទស្សន៍ ជារបស់ទូរទស្សន៍ ហើយមិនអាចកំណត់បានទេ។</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">សេវាកម្មតេឡេបញ្ជា</string>
     <string name="home_button_adb_note">ពេលមាន ADB គួរប្រើ ADB ដើម្បីកំណត់ប៊ូតុង Home។ មុខងារភាពងាយស្រួលគឺសម្រាប់ឧបករណ៍ដែលមិនអាចបើក ADB បាន។</string>
     <string name="adb_found_title">ADB ដំណើរការហើយ</string>
-    <string name="adb_found">ADB ដំណើរការលើឧបករណ៍នេះហើយ។ ធ្វើឱ្យ Vibe Launcher ជា Home តាម ADB ហើយបិទប៊ូតុង Home ភាពងាយស្រួលឬ? បោះបង់ទុកអ្វីៗដដែល។</string>
+    <string name="adb_found">ADB ដំណើរការលើឧបករណ៍នេះហើយ។ ធ្វើឱ្យ Vibe Launcher ជា Home តាម ADB ហើយបិទសេវាកម្មតេឡេបញ្ជាឬ? បោះបង់ទុកអ្វីៗដដែល។</string>
     <string name="adb_worked_before">Vibe Launcher ធ្លាប់ភ្ជាប់ ADB លើឧបករណ៍នេះពីមុន ដូច្នេះប្រហែលជាវាគ្រាន់តែត្រូវបានបិទ។ សូមបើកការបំបាត់កំហុសវិញក្នុងជម្រើសអ្នកអភិវឌ្ឍន៍។</string>
-    <string name="home_button_anyway">នៅតែប្រើប៊ូតុង Home</string>
+    <string name="home_button_anyway">នៅតែប្រើសេវាកម្មតេឡេបញ្ជា</string>
     <string name="home_key_agree">យល់ព្រម</string>
     <string name="home_key_steps">បន្ទាប់៖ ក្នុងបញ្ជីដែលបើកឡើង ជ្រើស “%1$s” បើកវា រួចចុចប៊ូតុងដើម។</string>
     <string name="home_key_steps_settings">បន្ទាប់៖ ឧបករណ៍នេះគ្មានផ្លូវផ្ទាល់ទៅការកំណត់ភាពងាយស្រួលទេ ដូច្នេះការកំណត់ Android នឹងបើកជំនួស។ នៅទីនោះ ចូលទៅ ចំណូលចិត្តឧបករណ៍ &gt; ភាពងាយស្រួល ជ្រើស “%1$s” បើកវា រួចចុច Home។</string>

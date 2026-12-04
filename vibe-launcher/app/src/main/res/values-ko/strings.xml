@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">홈에서 채널 키 무시</string>
     <string name="ignore_channel_keys_short">홈이 표시되는 동안 채널 위/아래는 기기의 TV 앱을 여는 대신 아무 동작도 하지 않습니다.</string>
     <string name="remote_buttons">리모컨 버튼</string>
-    <string name="remote_buttons_short">리모컨 버튼에 어느 앱에서나 할 일을 지정하세요. 앱 열기, 입력 전환 또는 동작. 누르기와 길게 누르기에 각각 따로 지정할 수 있습니다. 방향키, OK, 뒤로, 홈, 전원은 그대로입니다.</string>
+    <string name="remote_buttons_short">리모컨 버튼에 어느 앱에서나 할 일을 지정하세요. 앱 열기, 입력 전환 또는 동작. 누르기와 길게 누르기에 각각 따로 지정할 수 있습니다. 방향키, OK, 뒤로, 홈, 전원은 그대로입니다. 설정한 버튼은 글자 입력을 포함해 어디서나 원래 기능을 하지 않습니다.</string>
     <string name="remote_add">버튼 추가</string>
     <string name="remote_press_it">리모컨의 버튼을 누르세요</string>
     <string name="remote_tv_keeps">TV 자체 앱 버튼과 같은 일부 버튼은 TV가 사용하므로 설정할 수 없습니다.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">리모컨 서비스</string>
     <string name="home_button_adb_note">ADB를 사용할 수 있다면 ADB로 홈 버튼을 설정하는 것을 권장합니다. 접근성 기능은 ADB를 켤 수 없는 기기를 위한 것입니다.</string>
     <string name="adb_found_title">이제 ADB가 작동합니다</string>
-    <string name="adb_found">이제 이 기기에서 ADB가 작동합니다. ADB로 Vibe Launcher를 홈으로 만들고 접근성 홈 버튼을 끌까요? 취소하면 모두 그대로 둡니다.</string>
+    <string name="adb_found">이제 이 기기에서 ADB가 작동합니다. ADB로 Vibe Launcher를 홈으로 만들고 리모컨 서비스를 끌까요? 취소하면 모두 그대로 둡니다.</string>
     <string name="adb_worked_before">Vibe Launcher가 전에 이 기기의 ADB에 연결된 적이 있으므로, 지금은 꺼져 있을 가능성이 높습니다. 개발자 옵션에서 디버깅을 다시 켜세요.</string>
-    <string name="home_button_anyway">그래도 홈 버튼 사용</string>
+    <string name="home_button_anyway">그래도 리모컨 서비스 사용</string>
     <string name="home_key_agree">동의</string>
     <string name="home_key_steps">다음: 열리는 목록에서 ‘%1$s’을(를) 선택해 사용 설정한 다음 홈 버튼을 누르세요.</string>
     <string name="home_key_steps_settings">다음: 이 기기에는 접근성 설정으로 바로 가는 길이 없으므로 Android 설정이 열립니다. 거기서 기기 환경설정 &gt; 접근성으로 가서 “%1$s”을(를) 선택하고 켠 다음 홈을 누르세요.</string>

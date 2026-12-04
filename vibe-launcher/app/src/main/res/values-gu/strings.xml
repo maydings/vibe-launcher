@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">હોમ પર ચેનલ કી અવગણો</string>
     <string name="ignore_channel_keys_short">હોમ દેખાતું હોય ત્યારે ચૅનલ ઉપર અને નીચે કંઈ કરતા નથી, ઉપકરણની ટીવી ઍપ ખોલવાને બદલે.</string>
     <string name="remote_buttons">રિમોટનાં બટન</string>
-    <string name="remote_buttons_short">તમારા રિમોટના કોઈ બટનને કોઈ પણ ઍપમાં કરવા માટે કામ આપો: ઍપ ખોલવી, ઇનપુટ બદલવું અથવા કોઈ ક્રિયા. દબાવવા અને દબાવી રાખવા માટે અલગ અલગ કામ હોઈ શકે. તીર, OK, પાછળ, હોમ અને પાવર જેમ છે તેમ રહે છે.</string>
+    <string name="remote_buttons_short">તમારા રિમોટના કોઈ બટનને કોઈ પણ ઍપમાં કરવા માટે કામ આપો: ઍપ ખોલવી, ઇનપુટ બદલવું અથવા કોઈ ક્રિયા. દબાવવા અને દબાવી રાખવા માટે અલગ અલગ કામ હોઈ શકે. તીર, OK, પાછળ, હોમ અને પાવર જેમ છે તેમ રહે છે. સેટ કરેલું બટન બધે તેનું સામાન્ય કામ કરતું બંધ થાય છે, ટાઇપ કરતી વખતે પણ.</string>
     <string name="remote_add">બટન ઉમેરો</string>
     <string name="remote_press_it">તમારા રિમોટ પરનું બટન દબાવો</string>
     <string name="remote_tv_keeps">કેટલાંક બટન, જેમ કે ટીવીનાં પોતાનાં ઍપ બટન, ટીવીનાં છે અને સેટ કરી શકાતાં નથી.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">રિમોટ સેવા</string>
     <string name="home_button_adb_note">ADB ઉપલબ્ધ હોય ત્યારે હોમ બટન સેટ કરવા ADB વાપરવાની ભલામણ છે. ઍક્સેસિબિલિટી સુવિધા એવાં ઉપકરણો માટે છે જ્યાં ADB ચાલુ કરી શકાતું નથી.</string>
     <string name="adb_found_title">ADB હવે કામ કરે છે</string>
-    <string name="adb_found">આ ઉપકરણ પર હવે ADB કામ કરે છે. ADB દ્વારા Vibe Launcherને હોમ બનાવીએ અને ઍક્સેસિબિલિટી હોમ બટન બંધ કરીએ? રદ કરવાથી બધું જેમ છે તેમ રહેશે.</string>
+    <string name="adb_found">આ ઉપકરણ પર હવે ADB કામ કરે છે. ADB દ્વારા Vibe Launcherને હોમ બનાવીએ અને રિમોટ સેવા બંધ કરીએ? રદ કરવાથી બધું જેમ છે તેમ રહેશે.</string>
     <string name="adb_worked_before">Vibe Launcher પહેલાં આ ઉપકરણ પર ADB સાથે જોડાયું છે, તેથી તે મોટે ભાગે ફક્ત બંધ છે. ડેવલપર વિકલ્પોમાં ડિબગિંગ ફરી ચાલુ કરો.</string>
-    <string name="home_button_anyway">છતાં હોમ બટન વાપરો</string>
+    <string name="home_button_anyway">છતાં રિમોટ સેવા વાપરો</string>
     <string name="home_key_agree">સંમત છું</string>
     <string name="home_key_steps">આગળ: ખૂલતી સૂચિમાં “%1$s” પસંદ કરો, તેને ચાલુ કરો, પછી હોમ દબાવો.</string>
     <string name="home_key_steps_settings">આગળ: આ ઉપકરણમાં ઍક્સેસિબિલિટી સેટિંગ્સ સુધી સીધો રસ્તો નથી, તેથી Androidનાં સેટિંગ્સ ખૂલશે. ત્યાં ઉપકરણ પસંદગીઓ &gt; ઍક્સેસિબિલિટીમાં જાઓ, “%1$s” પસંદ કરો, ચાલુ કરો, પછી હોમ દબાવો.</string>

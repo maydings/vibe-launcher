@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Puuza vitufe vya chaneli kwenye Skrini ya kwanza</string>
     <string name="ignore_channel_keys_short">Chaneli juu na chini hazifanyi chochote wakati Mwanzo unaonyeshwa, badala ya kufungua programu ya TV ya kifaa.</string>
     <string name="remote_buttons">Vitufe vya rimoti</string>
-    <string name="remote_buttons_short">Kipe kitufe cha rimoti yako jambo la kufanya katika programu yoyote: kufungua programu, kubadilisha ingizo au kitendo. Kubonyeza na kushikilia kila kimoja kinaweza kuwa na chake. Mishale, OK, Nyuma, Mwanzo na nishati hubaki kama zilivyo.</string>
+    <string name="remote_buttons_short">Kipe kitufe cha rimoti yako jambo la kufanya katika programu yoyote: kufungua programu, kubadilisha ingizo au kitendo. Kubonyeza na kushikilia kila kimoja kinaweza kuwa na chake. Mishale, OK, Nyuma, Mwanzo na nishati hubaki kama zilivyo. Kitufe ulichoweka huacha kufanya kazi yake ya kawaida kila mahali, hata unapoandika.</string>
     <string name="remote_add">Ongeza kitufe</string>
     <string name="remote_press_it">Bonyeza kitufe kwenye rimoti yako</string>
     <string name="remote_tv_keeps">Baadhi ya vitufe, kama vile vitufe vya programu vya TV yenyewe, ni vya TV na haviwezi kuwekwa.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Huduma ya rimoti</string>
     <string name="home_button_adb_note">Inapopatikana, inapendekezwa kutumia ADB kuweka kitufe cha Mwanzo. Kipengele cha ufikivu ni kwa vifaa ambavyo ADB haiwezi kuwashwa.</string>
     <string name="adb_found_title">ADB inafanya kazi sasa</string>
-    <string name="adb_found">ADB sasa inafanya kazi kwenye kifaa hiki. Ufanye Vibe Launcher kuwa Mwanzo kupitia ADB na uzime kitufe cha Mwanzo cha ufikivu? Ghairi huacha kila kitu kama kilivyo.</string>
+    <string name="adb_found">ADB sasa inafanya kazi kwenye kifaa hiki. Ufanye Vibe Launcher kuwa Mwanzo kupitia ADB na uzime huduma ya rimoti? Ghairi huacha kila kitu kama kilivyo.</string>
     <string name="adb_worked_before">Vibe Launcher imewahi kuunganishwa na ADB kwenye kifaa hiki, kwa hivyo huenda imezimwa tu. Washa tena utatuzi katika Chaguo za wasanidi programu.</string>
-    <string name="home_button_anyway">Tumia kitufe cha Mwanzo hata hivyo</string>
+    <string name="home_button_anyway">Tumia huduma ya rimoti hata hivyo</string>
     <string name="home_key_agree">Ninakubali</string>
     <string name="home_key_steps">Kisha: katika orodha itakayofunguka, chagua “%1$s”, iwashe, kisha ubonyeze Mwanzo.</string>
     <string name="home_key_steps_settings">Inayofuata: kifaa hiki hakina njia ya moja kwa moja ya mipangilio ya ufikivu, kwa hivyo Mipangilio ya Android itafunguka. Huko, nenda kwenye Mapendeleo ya Kifaa &gt; Ufikivu, chagua “%1$s”, iwashe, kisha ubonyeze Mwanzo.</string>

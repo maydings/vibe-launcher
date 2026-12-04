@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Ignorar las teclas de canal en el inicio</string>
     <string name="ignore_channel_keys_short">Canal arriba y abajo no hacen nada mientras se muestra el Inicio, en lugar de abrir la app de TV del dispositivo.</string>
     <string name="remote_buttons">Botones del mando</string>
-    <string name="remote_buttons_short">Dale a un botón del mando algo que hacer en cualquier app: abrir una app, cambiar de entrada o una acción. Pulsar y mantener pueden tener cada uno la suya. Las flechas, OK, Atrás, Inicio y encendido se quedan como están.</string>
+    <string name="remote_buttons_short">Dale a un botón del mando algo que hacer en cualquier app: abrir una app, cambiar de entrada o una acción. Pulsar y mantener pueden tener cada uno la suya. Las flechas, OK, Atrás, Inicio y encendido se quedan como están. Un botón que configures deja de hacer su función habitual en todas partes, también al escribir.</string>
     <string name="remote_add">Añadir un botón</string>
     <string name="remote_press_it">Pulsa el botón en el mando</string>
     <string name="remote_tv_keeps">Algunos botones, como los botones de aplicaciones propios del televisor, pertenecen al televisor y no se pueden configurar.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Servicio del mando</string>
     <string name="home_button_adb_note">Se recomienda usar ADB para configurar el botón Inicio cuando esté disponible. La función de accesibilidad es para dispositivos en los que no se puede activar ADB.</string>
     <string name="adb_found_title">ADB ya funciona</string>
-    <string name="adb_found">ADB ya funciona en este dispositivo. ¿Hacer que Vibe Launcher sea el Inicio mediante ADB y desactivar el botón Inicio de accesibilidad? Cancelar lo deja todo como está.</string>
+    <string name="adb_found">ADB ya funciona en este dispositivo. ¿Hacer que Vibe Launcher sea el Inicio mediante ADB y desactivar el servicio del mando? Cancelar lo deja todo como está.</string>
     <string name="adb_worked_before">Vibe Launcher ya se conectó antes a ADB en este dispositivo, así que probablemente solo esté desactivado. Vuelve a activar la depuración en Opciones para desarrolladores.</string>
-    <string name="home_button_anyway">Usar el botón Inicio de todos modos</string>
+    <string name="home_button_anyway">Usar el servicio del mando de todos modos</string>
     <string name="home_key_agree">Aceptar</string>
     <string name="home_key_steps">A continuación: en la lista que se abre, elige «%1$s», actívalo y pulsa Inicio.</string>
     <string name="home_key_steps_settings">Siguiente: este dispositivo no tiene acceso directo a los ajustes de accesibilidad, así que se abren los ajustes de Android. Allí, ve a Preferencias del dispositivo &gt; Accesibilidad, elige «%1$s», actívalo y pulsa Inicio.</string>

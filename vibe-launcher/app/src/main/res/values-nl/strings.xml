@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Kanaaltoetsen negeren op het startscherm</string>
     <string name="ignore_channel_keys_short">Kanaal omhoog en omlaag doen niets terwijl Home in beeld is, in plaats van de tv-app van het apparaat te openen.</string>
     <string name="remote_buttons">Knoppen van de afstandsbediening</string>
-    <string name="remote_buttons_short">Geef een knop op je afstandsbediening iets te doen in elke app: een app openen, van ingang wisselen of een actie. Indrukken en ingedrukt houden kunnen elk hun eigen hebben. De pijlen, OK, Terug, Home en aan/uit blijven zoals ze zijn.</string>
+    <string name="remote_buttons_short">Geef een knop op je afstandsbediening iets te doen in elke app: een app openen, van ingang wisselen of een actie. Indrukken en ingedrukt houden kunnen elk hun eigen hebben. De pijlen, OK, Terug, Home en aan/uit blijven zoals ze zijn. Een ingestelde knop doet nergens meer zijn gewone werk, ook niet bij het typen.</string>
     <string name="remote_add">Knop toevoegen</string>
     <string name="remote_press_it">Druk op de knop op je afstandsbediening</string>
     <string name="remote_tv_keeps">Sommige knoppen, zoals de eigen app-knoppen van de tv, horen bij de tv en kunnen niet worden ingesteld.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Afstandsbedieningsservice</string>
     <string name="home_button_adb_note">Als ADB beschikbaar is, wordt aangeraden de Home-knop daarmee in te stellen. De toegankelijkheidsfunctie is voor apparaten waarop ADB niet aan kan.</string>
     <string name="adb_found_title">ADB werkt nu</string>
-    <string name="adb_found">ADB werkt nu op dit apparaat. Vibe Launcher via ADB Home maken en de Home-knop via toegankelijkheid uitzetten? Annuleren laat alles zoals het is.</string>
+    <string name="adb_found">ADB werkt nu op dit apparaat. Vibe Launcher via ADB Home maken en de afstandsbedieningsservice uitzetten? Annuleren laat alles zoals het is.</string>
     <string name="adb_worked_before">Vibe Launcher was eerder al met ADB op dit apparaat verbonden, dus het staat waarschijnlijk alleen uit. Zet foutopsporing weer aan in Ontwikkelaarsopties.</string>
-    <string name="home_button_anyway">Toch de Home-knop gebruiken</string>
+    <string name="home_button_anyway">Toch de afstandsbedieningsservice gebruiken</string>
     <string name="home_key_agree">Akkoord</string>
     <string name="home_key_steps">Daarna: kies in de lijst die opent ‘%1$s’, zet het aan en druk op de startknop.</string>
     <string name="home_key_steps_settings">Volgende stap: dit apparaat heeft geen directe weg naar de toegankelijkheidsinstellingen, dus de Android-instellingen openen. Ga daar naar Apparaatvoorkeuren &gt; Toegankelijkheid, kies ‘%1$s’, zet het aan en druk op Home.</string>

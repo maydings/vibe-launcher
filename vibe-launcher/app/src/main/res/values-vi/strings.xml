@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Bỏ qua phím kênh trên màn hình chính</string>
     <string name="ignore_channel_keys_short">Kênh lên và xuống không làm gì khi đang hiện Màn hình chính, thay vì mở ứng dụng TV của thiết bị.</string>
     <string name="remote_buttons">Nút điều khiển từ xa</string>
-    <string name="remote_buttons_short">Giao cho một nút trên điều khiển việc để làm trong bất kỳ ứng dụng nào: mở ứng dụng, chuyển đầu vào hoặc một thao tác. Nhấn và nhấn giữ có thể có việc riêng. Các mũi tên, OK, Quay lại, Màn hình chính và nguồn vẫn giữ nguyên.</string>
+    <string name="remote_buttons_short">Giao cho một nút trên điều khiển việc để làm trong bất kỳ ứng dụng nào: mở ứng dụng, chuyển đầu vào hoặc một thao tác. Nhấn và nhấn giữ có thể có việc riêng. Các mũi tên, OK, Quay lại, Màn hình chính và nguồn vẫn giữ nguyên. Nút bạn đã thiết lập sẽ không còn làm việc thường lệ của nó ở mọi nơi, kể cả khi gõ chữ.</string>
     <string name="remote_add">Thêm nút</string>
     <string name="remote_press_it">Nhấn nút trên điều khiển của bạn</string>
     <string name="remote_tv_keeps">Một số nút, chẳng hạn các nút ứng dụng riêng của TV, thuộc về TV và không thể thiết lập.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Dịch vụ điều khiển từ xa</string>
     <string name="home_button_adb_note">Khi có ADB, bạn nên dùng ADB để đặt nút Màn hình chính. Tính năng hỗ trợ tiếp cận dành cho thiết bị không bật được ADB.</string>
     <string name="adb_found_title">ADB đã hoạt động</string>
-    <string name="adb_found">ADB đã hoạt động trên thiết bị này. Đặt Vibe Launcher làm Màn hình chính qua ADB và tắt nút Màn hình chính hỗ trợ tiếp cận? Hủy sẽ giữ nguyên mọi thứ.</string>
+    <string name="adb_found">ADB đã hoạt động trên thiết bị này. Đặt Vibe Launcher làm Màn hình chính qua ADB và tắt dịch vụ điều khiển từ xa? Hủy sẽ giữ nguyên mọi thứ.</string>
     <string name="adb_worked_before">Vibe Launcher đã từng kết nối ADB trên thiết bị này, nên có lẽ nó chỉ đang bị tắt. Hãy bật lại gỡ lỗi trong Tùy chọn cho nhà phát triển.</string>
-    <string name="home_button_anyway">Vẫn dùng nút Màn hình chính</string>
+    <string name="home_button_anyway">Vẫn dùng dịch vụ điều khiển từ xa</string>
     <string name="home_key_agree">Đồng ý</string>
     <string name="home_key_steps">Tiếp theo: trong danh sách mở ra, chọn “%1$s”, bật lên rồi nhấn nút Màn hình chính.</string>
     <string name="home_key_steps_settings">Tiếp theo: thiết bị này không có đường vào thẳng cài đặt hỗ trợ tiếp cận, nên Cài đặt Android sẽ mở ra. Ở đó, vào Tùy chọn thiết bị &gt; Hỗ trợ tiếp cận, chọn “%1$s”, bật lên, rồi nhấn Màn hình chính.</string>

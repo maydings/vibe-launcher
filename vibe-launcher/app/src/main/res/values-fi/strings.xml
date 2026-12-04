@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Ohita kanavanäppäimet aloitusnäytössä</string>
     <string name="ignore_channel_keys_short">Kanava ylös ja alas eivät tee mitään aloitusnäytön ollessa esillä, sen sijaan että ne avaisivat laitteen TV-sovelluksen.</string>
     <string name="remote_buttons">Kaukosäätimen painikkeet</string>
-    <string name="remote_buttons_short">Anna kaukosäätimen painikkeelle tehtävä missä tahansa sovelluksessa: avaa sovellus, vaihda tuloa tai tee toiminto. Painalluksella ja pitkällä painalluksella voi olla kummallakin omansa. Nuolet, OK, Takaisin, Koti ja virta pysyvät ennallaan.</string>
+    <string name="remote_buttons_short">Anna kaukosäätimen painikkeelle tehtävä missä tahansa sovelluksessa: avaa sovellus, vaihda tuloa tai tee toiminto. Painalluksella ja pitkällä painalluksella voi olla kummallakin omansa. Nuolet, OK, Takaisin, Koti ja virta pysyvät ennallaan. Määritetty painike lakkaa tekemästä tavallista tehtäväänsä kaikkialla, myös kirjoitettaessa.</string>
     <string name="remote_add">Lisää painike</string>
     <string name="remote_press_it">Paina kaukosäätimen painiketta</string>
     <string name="remote_tv_keeps">Jotkin painikkeet, kuten television omat sovelluspainikkeet, kuuluvat televisiolle, eikä niitä voi määrittää.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Kaukosäädinpalvelu</string>
     <string name="home_button_adb_note">Kun ADB on käytettävissä, Koti-painike kannattaa asettaa sen kautta. Esteettömyystoiminto on laitteille, joissa ADB:tä ei voi ottaa käyttöön.</string>
     <string name="adb_found_title">ADB toimii nyt</string>
-    <string name="adb_found">ADB toimii nyt tässä laitteessa. Tehdäänkö Vibe Launcherista aloitusnäyttö ADB:n kautta ja poistetaan esteettömyyden Koti-painike käytöstä? Peruuta jättää kaiken ennalleen.</string>
+    <string name="adb_found">ADB toimii nyt tässä laitteessa. Tehdäänkö Vibe Launcherista aloitusnäyttö ADB:n kautta ja poistetaan kaukosäädinpalvelu käytöstä? Peruuta jättää kaiken ennalleen.</string>
     <string name="adb_worked_before">Vibe Launcher on aiemmin yhdistänyt tämän laitteen ADB:hen, joten se on luultavasti vain pois päältä. Ota virheenkorjaus taas käyttöön Kehittäjäasetuksissa.</string>
-    <string name="home_button_anyway">Käytä Koti-painiketta silti</string>
+    <string name="home_button_anyway">Käytä kaukosäädinpalvelua silti</string>
     <string name="home_key_agree">Hyväksy</string>
     <string name="home_key_steps">Seuraavaksi: valitse avautuvasta luettelosta ”%1$s”, ota se käyttöön ja paina aloitusnäyttöpainiketta.</string>
     <string name="home_key_steps_settings">Seuraavaksi: tässä laitteessa ei ole suoraa reittiä esteettömyysasetuksiin, joten Androidin asetukset avautuvat. Siirry siellä kohtaan Laitteen asetukset &gt; Esteettömyys, valitse ”%1$s”, ota se käyttöön ja paina sitten Koti.</string>

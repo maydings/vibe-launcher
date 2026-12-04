@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Zanemari tipke kanala na početnom zaslonu</string>
     <string name="ignore_channel_keys_short">Kanal gore i dolje ne rade ništa dok je prikazan početni zaslon, umjesto da otvore TV aplikaciju uređaja.</string>
     <string name="remote_buttons">Tipke daljinskog</string>
-    <string name="remote_buttons_short">Dajte tipki na daljinskom nešto što će raditi u bilo kojoj aplikaciji: otvoriti aplikaciju, promijeniti ulaz ili radnju. Pritisak i držanje mogu imati svaki svoje. Strelice, OK, Natrag, Početna i napajanje ostaju kakvi jesu.</string>
+    <string name="remote_buttons_short">Dajte tipki na daljinskom nešto što će raditi u bilo kojoj aplikaciji: otvoriti aplikaciju, promijeniti ulaz ili radnju. Pritisak i držanje mogu imati svaki svoje. Strelice, OK, Natrag, Početna i napajanje ostaju kakvi jesu. Postavljena tipka svugdje prestaje raditi svoj uobičajeni posao, i pri tipkanju.</string>
     <string name="remote_add">Dodaj tipku</string>
     <string name="remote_press_it">Pritisnite tipku na daljinskom</string>
     <string name="remote_tv_keeps">Neke tipke, poput vlastitih tipki za aplikacije na televizoru, pripadaju televizoru i ne mogu se postaviti.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Usluga daljinskog upravljača</string>
     <string name="home_button_adb_note">Kad je dostupan, preporučuje se postaviti tipku Početna putem ADB-a. Značajka pristupačnosti namijenjena je uređajima na kojima se ADB ne može uključiti.</string>
     <string name="adb_found_title">ADB sada radi</string>
-    <string name="adb_found">ADB sada radi na ovom uređaju. Postaviti Vibe Launcher kao Početni zaslon putem ADB-a i isključiti tipku Početna za pristupačnost? Odustani ostavlja sve kako jest.</string>
+    <string name="adb_found">ADB sada radi na ovom uređaju. Postaviti Vibe Launcher kao Početni zaslon putem ADB-a i isključiti uslugu daljinskog upravljača? Odustani ostavlja sve kako jest.</string>
     <string name="adb_worked_before">Vibe Launcher se već povezao s ADB-om na ovom uređaju, pa je vjerojatno samo isključen. Ponovno uključite otklanjanje pogrešaka u Opcijama za razvojne programere.</string>
-    <string name="home_button_anyway">Ipak koristi tipku Početna</string>
+    <string name="home_button_anyway">Ipak koristi uslugu daljinskog upravljača</string>
     <string name="home_key_agree">Slažem se</string>
     <string name="home_key_steps">Zatim: na popisu koji se otvori odaberite „%1$s”, uključite ga i pritisnite Početno.</string>
     <string name="home_key_steps_settings">Dalje: ovaj uređaj nema izravan put do postavki pristupačnosti, pa se otvaraju postavke Androida. Ondje idite na Postavke uređaja &gt; Pristupačnost, odaberite „%1$s”, uključite je i pritisnite Početna.</string>

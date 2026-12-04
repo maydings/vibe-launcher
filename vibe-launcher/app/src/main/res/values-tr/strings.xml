@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Ana ekranda kanal tuşlarını yok say</string>
     <string name="ignore_channel_keys_short">Kanal yukarı ve aşağı, Ana Ekran gösterilirken cihazın TV uygulamasını açmak yerine hiçbir şey yapmaz.</string>
     <string name="remote_buttons">Kumanda düğmeleri</string>
-    <string name="remote_buttons_short">Kumandanızdaki bir düğmeye her uygulamada yapacağı bir iş verin: bir uygulama açmak, giriş değiştirmek veya bir eylem. Basma ve basılı tutmanın her birinin kendi işi olabilir. Oklar, OK, Geri, Ana ekran ve güç olduğu gibi kalır.</string>
+    <string name="remote_buttons_short">Kumandanızdaki bir düğmeye her uygulamada yapacağı bir iş verin: bir uygulama açmak, giriş değiştirmek veya bir eylem. Basma ve basılı tutmanın her birinin kendi işi olabilir. Oklar, OK, Geri, Ana ekran ve güç olduğu gibi kalır. Ayarladığınız düğme, yazı yazarken de dahil her yerde normal işini yapmaz.</string>
     <string name="remote_add">Düğme ekle</string>
     <string name="remote_press_it">Kumandanızdaki düğmeye basın</string>
     <string name="remote_tv_keeps">TV\'nin kendi uygulama düğmeleri gibi bazı düğmeler TV\'ye aittir ve ayarlanamaz.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Kumanda servisi</string>
     <string name="home_button_adb_note">Kullanılabildiğinde Ana Ekran tuşunu ADB ile ayarlamanız önerilir. Erişilebilirlik özelliği, ADB\'nin açılamadığı cihazlar içindir.</string>
     <string name="adb_found_title">ADB artık çalışıyor</string>
-    <string name="adb_found">ADB artık bu cihazda çalışıyor. Vibe Launcher ADB üzerinden Ana Ekran yapılsın ve erişilebilirlik Ana Ekran tuşu kapatılsın mı? İptal her şeyi olduğu gibi bırakır.</string>
+    <string name="adb_found">ADB artık bu cihazda çalışıyor. Vibe Launcher ADB üzerinden Ana Ekran yapılsın ve kumanda servisi kapatılsın mı? İptal her şeyi olduğu gibi bırakır.</string>
     <string name="adb_worked_before">Vibe Launcher bu cihazda daha önce ADB\'ye bağlandı, yani büyük olasılıkla sadece kapalı. Geliştirici seçeneklerinde hata ayıklamayı yeniden açın.</string>
-    <string name="home_button_anyway">Yine de Ana Ekran tuşunu kullan</string>
+    <string name="home_button_anyway">Yine de kumanda servisini kullan</string>
     <string name="home_key_agree">Kabul ediyorum</string>
     <string name="home_key_steps">Sonra: açılan listede “%1$s” seçeneğini seçip açın, ardından Ana ekran düğmesine basın.</string>
     <string name="home_key_steps_settings">Sonraki adım: bu cihazda erişilebilirlik ayarlarına doğrudan bir yol yok, bu yüzden Android ayarları açılır. Orada Cihaz Tercihleri &gt; Erişilebilirlik\'e gidin, “%1$s” öğesini seçin, açın ve ardından Ana Ekran tuşuna basın.</string>

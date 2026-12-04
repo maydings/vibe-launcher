@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Ignorer les touches de chaîne sur l\'accueil</string>
     <string name="ignore_channel_keys_short">Chaîne + et Chaîne − ne font rien tant que l\'accueil est affiché, au lieu d\'ouvrir l\'appli TV de l\'appareil.</string>
     <string name="remote_buttons">Boutons de la télécommande</string>
-    <string name="remote_buttons_short">Donnez à un bouton de la télécommande quelque chose à faire dans n\'importe quelle appli : ouvrir une appli, changer d\'entrée ou une action. Un appui et un appui long peuvent avoir chacun la leur. Les flèches, OK, Retour, Accueil et l\'alimentation restent tels quels.</string>
+    <string name="remote_buttons_short">Donnez à un bouton de la télécommande quelque chose à faire dans n\'importe quelle appli : ouvrir une appli, changer d\'entrée ou une action. Un appui et un appui long peuvent avoir chacun la leur. Les flèches, OK, Retour, Accueil et l\'alimentation restent tels quels. Un bouton configuré ne fait plus son travail habituel nulle part, même pour la saisie.</string>
     <string name="remote_add">Ajouter un bouton</string>
     <string name="remote_press_it">Appuyez sur le bouton de la télécommande</string>
     <string name="remote_tv_keeps">Certains boutons, comme les boutons d\'applications propres au téléviseur, appartiennent au téléviseur et ne peuvent pas être configurés.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Service de télécommande</string>
     <string name="home_button_adb_note">Lorsqu\'il est disponible, il est recommandé d\'utiliser ADB pour régler le bouton Accueil. La fonction d\'accessibilité est destinée aux appareils où ADB ne peut pas être activé.</string>
     <string name="adb_found_title">ADB fonctionne maintenant</string>
-    <string name="adb_found">ADB fonctionne maintenant sur cet appareil. Faire de Vibe Launcher l\'écran d\'accueil via ADB et désactiver le bouton Accueil d\'accessibilité ? Annuler laisse tout tel quel.</string>
+    <string name="adb_found">ADB fonctionne maintenant sur cet appareil. Faire de Vibe Launcher l\'écran d\'accueil via ADB et désactiver le service de télécommande ? Annuler laisse tout tel quel.</string>
     <string name="adb_worked_before">Vibe Launcher s\'est déjà connecté à l\'ADB de cet appareil, il est donc probablement juste désactivé. Réactivez le débogage dans les Options pour les développeurs.</string>
-    <string name="home_button_anyway">Utiliser quand même le bouton Accueil</string>
+    <string name="home_button_anyway">Utiliser quand même le service de télécommande</string>
     <string name="home_key_agree">Accepter</string>
     <string name="home_key_steps">Ensuite : dans la liste qui s\'ouvre, choisissez « %1$s », activez-le, puis appuyez sur Accueil.</string>
     <string name="home_key_steps_settings">Ensuite : cet appareil n\'a pas d\'accès direct aux paramètres d\'accessibilité, ce sont donc les paramètres d\'Android qui s\'ouvrent. Allez dans Préférences de l\'appareil &gt; Accessibilité, choisissez « %1$s », activez-le, puis appuyez sur Accueil.</string>

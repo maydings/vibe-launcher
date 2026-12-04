@@ -10,7 +10,7 @@ import android.provider.Settings;
 import android.widget.Toast;
 
 /**
- * What the Home button service (HomeKeyService) lends the rest of the app while Android has it bound (never
+ * What the Remote service (HomeKeyService) lends the rest of the app while Android has it bound (never
  * set while it's off), and the way to turn it on: shared by Home's first start and gear menu, and Settings.
  */
 final class HomeButtonLink {
@@ -28,7 +28,7 @@ final class HomeButtonLink {
     }
 
     /**
-     * Says what the Home button service sees, and that nothing leaves the TV, before the user is sent to turn
+     * Says what the Remote service sees, and that nothing leaves the TV, before the user is sent to turn
      * it on: an accessibility service owes its user that.
      */
     static void offer(Activity activity) {
@@ -105,7 +105,7 @@ final class HomeButtonLink {
     }
 
     /**
-     * The Home button service offered for Home at power-on: why first, and ADB recommended where it has worked.
+     * The Remote service offered for Home at power-on: why first, and ADB recommended where it has worked.
      * Remembered as offered, so Home doesn't offer it again after a Cancel in Settings; done as in offer.
      */
     static void offerForPowerOn(Activity activity, Runnable done) {

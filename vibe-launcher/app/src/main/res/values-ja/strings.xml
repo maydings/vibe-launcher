@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">ホームでチャンネルキーを無視</string>
     <string name="ignore_channel_keys_short">ホームの表示中は、デバイスのテレビアプリを開く代わりに、チャンネルの上下は何もしません。</string>
     <string name="remote_buttons">リモコンのボタン</string>
-    <string name="remote_buttons_short">リモコンのボタンに、どのアプリでも働く役割を割り当てます。アプリを開く、入力を切り替える、またはアクション。押したときと長押ししたときで別々に設定できます。矢印、OK、戻る、ホーム、電源はそのままです。</string>
+    <string name="remote_buttons_short">リモコンのボタンに、どのアプリでも働く役割を割り当てます。アプリを開く、入力を切り替える、またはアクション。押したときと長押ししたときで別々に設定できます。矢印、OK、戻る、ホーム、電源はそのままです。設定したボタンは、文字入力を含め、どこでも本来の働きをしなくなります。</string>
     <string name="remote_add">ボタンを追加</string>
     <string name="remote_press_it">リモコンのボタンを押してください</string>
     <string name="remote_tv_keeps">テレビ独自のアプリボタンなど、一部のボタンはテレビのもので、設定できません。</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">リモコンサービス</string>
     <string name="home_button_adb_note">ADB が使える場合は、ADB でホームボタンを設定することをおすすめします。ユーザー補助機能は、ADB をオンにできないデバイス向けです。</string>
     <string name="adb_found_title">ADB が使えるようになりました</string>
-    <string name="adb_found">このデバイスで ADB が使えるようになりました。ADB で Vibe Launcher をホームにして、ユーザー補助のホームボタンをオフにしますか？キャンセルするとすべてそのままです。</string>
+    <string name="adb_found">このデバイスで ADB が使えるようになりました。ADB で Vibe Launcher をホームにして、リモコンサービスをオフにしますか？キャンセルするとすべてそのままです。</string>
     <string name="adb_worked_before">Vibe Launcher は以前このデバイスの ADB に接続できたので、今はオフになっているだけの可能性があります。開発者向けオプションでデバッグをオンに戻してください。</string>
-    <string name="home_button_anyway">それでもホームボタンを使う</string>
+    <string name="home_button_anyway">それでもリモコンサービスを使う</string>
     <string name="home_key_agree">同意する</string>
     <string name="home_key_steps">次に、表示されるリストで「%1$s」を選んでオンにし、ホームボタンを押してください。</string>
     <string name="home_key_steps_settings">次に：このデバイスにはユーザー補助設定へ直接行く方法がないため、Android の設定が開きます。そこで [デバイス設定] &gt; [ユーザー補助] に進み、「%1$s」を選んでオンにし、ホームを押してください。</string>

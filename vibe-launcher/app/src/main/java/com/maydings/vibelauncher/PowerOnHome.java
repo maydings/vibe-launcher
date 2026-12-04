@@ -11,7 +11,7 @@ import android.os.Looper;
 /**
  * Settings > General > Home at power-on (off by default): for TVs that wake up on the input or app they
  * were left on (the Sonys go back to the last HDMI input), Home comes up shortly after the screen turns on.
- * The Home button service does it while it's on, and skips it if a key was pressed first; otherwise Home's own
+ * The Remote service does it while it's on, and skips it if a key was pressed first; otherwise Home's own
  * process does, which can't see keys in other apps.
  */
 final class PowerOnHome {
@@ -39,7 +39,7 @@ final class PowerOnHome {
         BroadcastReceiver receiver = new BroadcastReceiver() {
             @Override
             public void onReceive(Context c, Intent i) {
-                // The Home button service does it itself, with its key check.
+                // The Remote service does it itself, with its key check.
                 if (HomeButtonLink.bound() || !new VibeSettings(app).powerOnHome()) return;
                 handler.removeCallbacks(launch);
                 handler.postDelayed(launch, DELAY_MS);

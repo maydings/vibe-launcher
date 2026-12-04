@@ -387,9 +387,9 @@ final class AdbSettingsPages {
         return page;
     }
 
-    /** Advanced's accessibility Home button row, while it's made. */
+    /** Advanced's Remote service row, while it's made. */
     Row homeButtonRow;
-    /** The switch from the Home button service to ADB has been offered this visit to Settings. */
+    /** The switch from the Remote service to ADB has been offered this visit to Settings. */
     boolean switchOffered;
 
     /** The accessibility row as the service and ADB are now; again when Settings is back from Accessibility. */
@@ -403,7 +403,7 @@ final class AdbSettingsPages {
         if (homeButtonRow.view.hasFocus() && appsPage != null) screen.showAbout(appsPage, homeButtonRow);
     }
 
-    /** The Home button service off: by itself while it's running, else from the TV's Accessibility settings. */
+    /** The Remote service off: by itself while it's running, else from the TV's Accessibility settings. */
     void homeButtonOff() {
         Runnable off = HomeButtonLink.turnOff;
         if (off != null) off.run();
@@ -412,7 +412,7 @@ final class AdbSettingsPages {
     }
 
     /**
-     * ADB works now, while the Home button service is on: asked once a visit whether to make Vibe Launcher Home
+     * ADB works now, while the Remote service is on: asked once a visit whether to make Vibe Launcher Home
      * through ADB and turn the service off. Cancel leaves both as they are. Already Home that way, only the
      * service goes.
      */
@@ -438,7 +438,7 @@ final class AdbSettingsPages {
         makeHome(page, null);
     }
 
-    /** As makeHome, then done once Vibe Launcher is Home (the Home button service turned off, after adbWorks). */
+    /** As makeHome, then done once Vibe Launcher is Home (the Remote service turned off, after adbWorks). */
     void makeHome(Page page, Runnable done) {
         List<String> stock = TvControl.stockOn(screen.ctx);
         runAdb(page, TvControl.makeHomeCommand(screen.ctx, stock), r -> {
@@ -467,7 +467,7 @@ final class AdbSettingsPages {
         runAdb(page, TvControl.restoreHomeCommand(screen.ctx, stock), r -> {
             android.content.pm.PackageManager pm = screen.ctx.getPackageManager();
             for (String pkg : stock) if (TvApps.isOn(pm, pkg)) TvApps.remember(screen.ctx, pkg, true);
-            // The Home button service would cover the stock home screen as soon as it showed, and going back would
+            // The Remote service would cover the stock home screen as soon as it showed, and going back would
             // seem not to work: off with it too.
             if (DefaultHome.homeButtonOn(screen.ctx)) homeButtonOff();
             page.refresh();

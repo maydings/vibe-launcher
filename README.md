@@ -214,7 +214,8 @@ back.
 
 **Remote buttons** (Settings > General) give a button on your remote something to do in any app: open an app,
 switch to an input, or an action such as mute, sleep or the screensaver. A press and a hold can each have their
-own. Add a button by pressing it; the arrows, OK, Back, Home and power stay as they are. It works through the
+own. Add a button by pressing it; the arrows, OK, Back, Home and power stay as they are. A button
+you set up stops doing its usual job everywhere, typing included. It works through the
 Remote service (an accessibility service), which the same page turns on, and pauses while a game controller is connected.
 
 **Backup and restore** saves your whole setup to your phone or to the TV: your layout and pictures along with

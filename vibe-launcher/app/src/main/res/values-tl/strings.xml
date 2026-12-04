@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Huwag pansinin ang mga channel key sa Home</string>
     <string name="ignore_channel_keys_short">Walang ginagawa ang Channel up at down habang nakikita ang Home, sa halip na buksan ang TV app ng device.</string>
     <string name="remote_buttons">Mga button ng remote</string>
-    <string name="remote_buttons_short">Bigyan ng gagawin ang isang button sa remote mo sa anumang app: magbukas ng app, magpalit ng input, o isang aksyon. Puwedeng may kanya-kanya ang pindot at ang pagpindot nang matagal. Ang mga arrow, OK, Bumalik, Home at power ay nananatili sa dati.</string>
+    <string name="remote_buttons_short">Bigyan ng gagawin ang isang button sa remote mo sa anumang app: magbukas ng app, magpalit ng input, o isang aksyon. Puwedeng may kanya-kanya ang pindot at ang pagpindot nang matagal. Ang mga arrow, OK, Bumalik, Home at power ay nananatili sa dati. Ang button na na-set up mo ay hindi na gagawa ng karaniwan nitong trabaho kahit saan, pati sa pag-type.</string>
     <string name="remote_add">Magdagdag ng button</string>
     <string name="remote_press_it">Pindutin ang button sa remote mo</string>
     <string name="remote_tv_keeps">May ilang button, gaya ng sariling mga app button ng TV, na para sa TV at hindi mase-set up.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Serbisyo ng remote</string>
     <string name="home_button_adb_note">Kapag available, inirerekomendang gamitin ang ADB para itakda ang Home button. Ang accessibility feature ay para sa mga device kung saan hindi ma-on ang ADB.</string>
     <string name="adb_found_title">Gumagana na ang ADB</string>
-    <string name="adb_found">Gumagana na ang ADB sa device na ito. Gawing Home ang Vibe Launcher sa pamamagitan ng ADB at i-off ang accessibility Home button? Iiwan ng Kanselahin ang lahat kung ano ito ngayon.</string>
+    <string name="adb_found">Gumagana na ang ADB sa device na ito. Gawing Home ang Vibe Launcher sa pamamagitan ng ADB at i-off ang serbisyo ng remote? Iiwan ng Kanselahin ang lahat kung ano ito ngayon.</string>
     <string name="adb_worked_before">Nakakonekta na dati ang Vibe Launcher sa ADB sa device na ito, kaya malamang naka-off lang ito. I-on muli ang debugging sa Mga opsyon ng developer.</string>
-    <string name="home_button_anyway">Gamitin pa rin ang Home button</string>
+    <string name="home_button_anyway">Gamitin pa rin ang serbisyo ng remote</string>
     <string name="home_key_agree">Sumasang-ayon</string>
     <string name="home_key_steps">Susunod: sa listahang magbubukas, piliin ang “%1$s”, i-on ito, saka pindutin ang Home.</string>
     <string name="home_key_steps_settings">Susunod: walang direktang daan ang device na ito papunta sa accessibility settings, kaya bubukas ang Settings ng Android. Doon, pumunta sa Device Preferences &gt; Accessibility, piliin ang “%1$s”, i-on ito, pagkatapos ay pindutin ang Home.</string>

@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Ignorovat tlačítka kanálů na ploše</string>
     <string name="ignore_channel_keys_short">Kanál nahoru a dolů nic nedělají, dokud je zobrazená domovská obrazovka, místo aby otevřely TV aplikaci zařízení.</string>
     <string name="remote_buttons">Tlačítka ovladače</string>
-    <string name="remote_buttons_short">Dejte tlačítku na ovladači něco na práci v jakékoli aplikaci: otevřít aplikaci, přepnout vstup nebo akci. Stisk i podržení mohou mít každé své. Šipky, OK, Zpět, Domů a napájení zůstávají, jak jsou.</string>
+    <string name="remote_buttons_short">Dejte tlačítku na ovladači něco na práci v jakékoli aplikaci: otevřít aplikaci, přepnout vstup nebo akci. Stisk i podržení mohou mít každé své. Šipky, OK, Zpět, Domů a napájení zůstávají, jak jsou. Nastavené tlačítko přestane všude dělat svou obvyklou práci, i při psaní.</string>
     <string name="remote_add">Přidat tlačítko</string>
     <string name="remote_press_it">Stiskněte tlačítko na ovladači</string>
     <string name="remote_tv_keeps">Některá tlačítka, například vlastní tlačítka aplikací televizoru, patří televizoru a nelze je nastavit.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Služba ovladače</string>
     <string name="home_button_adb_note">Pokud je ADB k dispozici, doporučujeme nastavit tlačítko Domů přes něj. Funkce přístupnosti je pro zařízení, kde ADB nejde zapnout.</string>
     <string name="adb_found_title">ADB teď funguje</string>
-    <string name="adb_found">ADB na tomto zařízení teď funguje. Nastavit přes ADB Vibe Launcher jako domovskou obrazovku a vypnout tlačítko Domů přes přístupnost? Zrušit nechá vše, jak je.</string>
+    <string name="adb_found">ADB na tomto zařízení teď funguje. Nastavit přes ADB Vibe Launcher jako domovskou obrazovku a vypnout službu ovladače? Zrušit nechá vše, jak je.</string>
     <string name="adb_worked_before">Vibe Launcher se na tomto zařízení k ADB už dřív připojil, takže je nejspíš jen vypnuté. Znovu zapněte ladění v Možnostech pro vývojáře.</string>
-    <string name="home_button_anyway">Přesto použít tlačítko Domů</string>
+    <string name="home_button_anyway">Přesto použít službu ovladače</string>
     <string name="home_key_agree">Souhlasím</string>
     <string name="home_key_steps">Dál: v seznamu, který se otevře, vyberte „%1$s“, zapněte ho a stiskněte Domů.</string>
     <string name="home_key_steps_settings">Dále: toto zařízení nemá přímou cestu do nastavení přístupnosti, takže se otevře nastavení Androidu. Tam přejděte do Předvolby zařízení &gt; Přístupnost, vyberte „%1$s“, zapněte ji a stiskněte Domů.</string>

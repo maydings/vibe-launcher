@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Ignoruj przyciski kanałów na ekranie głównym</string>
     <string name="ignore_channel_keys_short">Kanał w górę i w dół nic nie robią, gdy widać ekran główny, zamiast otwierać aplikację TV urządzenia.</string>
     <string name="remote_buttons">Przyciski pilota</string>
-    <string name="remote_buttons_short">Daj przyciskowi na pilocie coś do zrobienia w dowolnej aplikacji: otwarcie aplikacji, zmianę wejścia lub akcję. Naciśnięcie i przytrzymanie mogą mieć każde swoją. Strzałki, OK, Wstecz, Ekran główny i zasilanie zostają bez zmian.</string>
+    <string name="remote_buttons_short">Daj przyciskowi na pilocie coś do zrobienia w dowolnej aplikacji: otwarcie aplikacji, zmianę wejścia lub akcję. Naciśnięcie i przytrzymanie mogą mieć każde swoją. Strzałki, OK, Wstecz, Ekran główny i zasilanie zostają bez zmian. Ustawiony przycisk wszędzie przestaje robić to, co zwykle, także przy pisaniu.</string>
     <string name="remote_add">Dodaj przycisk</string>
     <string name="remote_press_it">Naciśnij przycisk na pilocie</string>
     <string name="remote_tv_keeps">Niektóre przyciski, na przykład własne przyciski aplikacji telewizora, należą do telewizora i nie można ich ustawić.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Usługa pilota</string>
     <string name="home_button_adb_note">Jeśli ADB jest dostępne, zalecamy ustawienie przycisku Home przez ADB. Funkcja ułatwień dostępu jest dla urządzeń, na których nie da się włączyć ADB.</string>
     <string name="adb_found_title">ADB już działa</string>
-    <string name="adb_found">ADB działa teraz na tym urządzeniu. Ustawić przez ADB Vibe Launcher jako ekran główny i wyłączyć przycisk Home z ułatwień dostępu? Anuluj zostawia wszystko bez zmian.</string>
+    <string name="adb_found">ADB działa teraz na tym urządzeniu. Ustawić przez ADB Vibe Launcher jako ekran główny i wyłączyć usługę pilota? Anuluj zostawia wszystko bez zmian.</string>
     <string name="adb_worked_before">Vibe Launcher łączył się już z ADB na tym urządzeniu, więc pewnie jest ono tylko wyłączone. Włącz ponownie debugowanie w Opcjach programisty.</string>
-    <string name="home_button_anyway">Mimo to użyj przycisku Home</string>
+    <string name="home_button_anyway">Mimo to użyj usługi pilota</string>
     <string name="home_key_agree">Zgadzam się</string>
     <string name="home_key_steps">Dalej: na liście, która się otworzy, wybierz „%1$s”, włącz to i naciśnij przycisk ekranu głównego.</string>
     <string name="home_key_steps_settings">Dalej: to urządzenie nie ma bezpośredniej drogi do ustawień ułatwień dostępu, więc otworzą się ustawienia Androida. Tam przejdź do Ustawienia urządzenia &gt; Ułatwienia dostępu, wybierz „%1$s”, włącz i naciśnij Home.</string>

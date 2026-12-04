@@ -43,7 +43,7 @@ import java.util.function.Supplier;
  * second on the 940E). SettingsActivity only puts it on screen, with a fade, and hands
  * it back when it closes. The other pages are made as they're opened (a few rows, current values).
  *
- * General: language, reloading the backdrops, Home at power-on, the Home button service, Restart… (service
+ * General: language, reloading the backdrops, Home at power-on, the Remote service, Restart… (service
  * on), backup and restore (Backup, on the TV or through the phone) and updates (Updater). Appearance: tiles per row, inputs, the top bar and the slideshow's clock and backdrops. API
  * keys: the TMDB, YouTube and Plex keys, edited in place and explained under the list, SmartTube to install
  * or sign in to (the key-free way to YouTube backdrops), and a QR code for pasting the keys from a phone
@@ -598,7 +598,7 @@ final class SettingsScreen {
         Page page = new Page(ctx.getString(R.string.tab_general));
         page.link(R.string.language, () -> language.isEmpty()
                 ? ctx.getString(R.string.language_system) : Lang.name(language), this::languages);
-        // Turned on where nothing can do it reliably (not Home, Home button service off): the service offered.
+        // Turned on where nothing can do it reliably (not Home, Remote service off): the service offered.
         page.toggle(R.string.power_on_home, settings::powerOnHome, on -> {
             settings.setPowerOnHome(on);
             if (on && host != null && HomeButtonLink.powerOnNeedsIt(ctx)) HomeButtonLink.offerForPowerOn(host, adbPages::showHomeButton);
@@ -615,7 +615,7 @@ final class SettingsScreen {
         // The TV restarted through its own ADB (an app may not restart it), after asking. runAdb connects first,
         // walking through turning ADB on where it isn't yet; the reboot then goes without waiting for an answer,
         // which would never come (the connection drops) and read as a failure.
-        // No way in over ADB, with the Home button service on: the TV's power menu, which only it can open.
+        // No way in over ADB, with the Remote service on: the TV's power menu, which only it can open.
         page.add(R.string.restart, null, () -> explainThenDo(R.string.restart, R.string.restart_confirm,
                 () -> adbPages.runAdb(page, null, r -> {
                             adbPages.offAfterRestart();

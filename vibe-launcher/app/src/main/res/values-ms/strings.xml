@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Abaikan kekunci saluran di Laman Utama</string>
     <string name="ignore_channel_keys_short">Saluran atas dan bawah tidak melakukan apa-apa semasa Laman Utama dipaparkan, bukannya membuka apl TV peranti.</string>
     <string name="remote_buttons">Butang alat kawalan</string>
-    <string name="remote_buttons_short">Beri butang pada alat kawalan anda sesuatu untuk dilakukan dalam mana-mana apl: buka apl, tukar input atau satu tindakan. Tekan dan tahan masing-masing boleh ada tindakan sendiri. Anak panah, OK, Kembali, Laman Utama dan kuasa kekal seperti sedia ada.</string>
+    <string name="remote_buttons_short">Beri butang pada alat kawalan anda sesuatu untuk dilakukan dalam mana-mana apl: buka apl, tukar input atau satu tindakan. Tekan dan tahan masing-masing boleh ada tindakan sendiri. Anak panah, OK, Kembali, Laman Utama dan kuasa kekal seperti sedia ada. Butang yang anda tetapkan berhenti melakukan tugas biasanya di mana-mana, termasuk semasa menaip.</string>
     <string name="remote_add">Tambah butang</string>
     <string name="remote_press_it">Tekan butang pada alat kawalan anda</string>
     <string name="remote_tv_keeps">Sesetengah butang, seperti butang apl TV itu sendiri, adalah milik TV dan tidak boleh ditetapkan.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Perkhidmatan alat kawalan jauh</string>
     <string name="home_button_adb_note">Jika tersedia, disyorkan menggunakan ADB untuk menetapkan butang Laman Utama. Ciri kebolehcapaian adalah untuk peranti yang ADB-nya tidak boleh dihidupkan.</string>
     <string name="adb_found_title">ADB berfungsi sekarang</string>
-    <string name="adb_found">ADB kini berfungsi pada peranti ini. Jadikan Vibe Launcher Laman Utama melalui ADB dan matikan butang Laman Utama kebolehcapaian? Batal membiarkan semuanya seperti sedia ada.</string>
+    <string name="adb_found">ADB kini berfungsi pada peranti ini. Jadikan Vibe Launcher Laman Utama melalui ADB dan matikan perkhidmatan alat kawalan jauh? Batal membiarkan semuanya seperti sedia ada.</string>
     <string name="adb_worked_before">Vibe Launcher pernah bersambung ke ADB pada peranti ini, jadi mungkin ia cuma dimatikan. Hidupkan semula penyahpepijatan dalam Pilihan pembangun.</string>
-    <string name="home_button_anyway">Gunakan butang Laman Utama juga</string>
+    <string name="home_button_anyway">Gunakan perkhidmatan alat kawalan jauh juga</string>
     <string name="home_key_agree">Setuju</string>
     <string name="home_key_steps">Seterusnya: dalam senarai yang dibuka, pilih “%1$s”, hidupkannya, kemudian tekan Laman Utama.</string>
     <string name="home_key_steps_settings">Seterusnya: peranti ini tiada laluan terus ke tetapan kebolehcapaian, jadi Tetapan Android dibuka. Di sana, pergi ke Pilihan Peranti &gt; Kebolehcapaian, pilih “%1$s”, hidupkan, kemudian tekan Laman Utama.</string>

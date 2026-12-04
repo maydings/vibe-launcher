@@ -81,6 +81,7 @@ public final class SettingsActivity extends Activity {
     @Override
     protected void onPause() {
         screen.save();   // what's open keeps what it changed, before Home comes back
+        screen.remotePages.stopAsking();   // else the next button pressed in another app would go to its window
         super.onPause();
     }
 

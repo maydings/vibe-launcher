@@ -20,7 +20,7 @@ import java.util.Locale;
  * other way. Vibe Launcher only ever changes these with it, each when asked: debugging on and off (adb_enabled,
  * and on Android 11 and up adb_wifi_enabled, Wireless debugging, once paired: off when Settings closes if "Turn
  * debugging off when done" is on, and back on by itself when it next needs ADB), and the animation speeds
- * (Appearance), and turning on Vibe Launcher's own Home button service (HomeKeyService), after the window saying
+ * (Appearance), and turning on Vibe Launcher's own Remote service (HomeKeyService), after the window saying
  * what it does and only when OK is pressed there (HomeButtonLink.offer), and the TV's own screensaver on or off
  * (Appearance > System screensaver: screensaver_enabled). Ad blocking (AdBlock) uses the same
  * permission for one more: Android's Private DNS (private_dns_mode and private_dns_specifier), set to the
@@ -81,7 +81,7 @@ final class TvControl {
     }
 
     /**
-     * Vibe Launcher's Home button service (HomeKeyService) added to Android's list of accessibility services that
+     * Vibe Launcher's Remote service (HomeKeyService) added to Android's list of accessibility services that
      * are on, keeping every other one as it was, and accessibility switched on; false without the permission or if
      * Android doesn't list it as on afterwards. Only after the user agreed in HomeButtonLink.offer's window.
      */

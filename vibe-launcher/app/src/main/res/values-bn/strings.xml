@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">হোমে চ্যানেল কী উপেক্ষা করুন</string>
     <string name="ignore_channel_keys_short">হোম দেখানোর সময় চ্যানেল উপর ও নিচ কিছু করে না, ডিভাইসের টিভি অ্যাপ খোলার বদলে।</string>
     <string name="remote_buttons">রিমোটের বোতাম</string>
-    <string name="remote_buttons_short">আপনার রিমোটের কোনো বোতামকে যেকোনো অ্যাপে কিছু করার কাজ দিন: অ্যাপ খোলা, ইনপুট বদলানো বা কোনো অ্যাকশন। চাপ এবং ধরে রাখা, দুটোর আলাদা কাজ থাকতে পারে। তীর, OK, ব্যাক, হোম ও পাওয়ার যেমন আছে তেমনই থাকে।</string>
+    <string name="remote_buttons_short">আপনার রিমোটের কোনো বোতামকে যেকোনো অ্যাপে কিছু করার কাজ দিন: অ্যাপ খোলা, ইনপুট বদলানো বা কোনো অ্যাকশন। চাপ এবং ধরে রাখা, দুটোর আলাদা কাজ থাকতে পারে। তীর, OK, ব্যাক, হোম ও পাওয়ার যেমন আছে তেমনই থাকে। সেট করা বোতাম সব জায়গায় তার স্বাভাবিক কাজ আর করে না, টাইপ করার সময়ও।</string>
     <string name="remote_add">বোতাম যোগ করুন</string>
     <string name="remote_press_it">আপনার রিমোটের বোতামটি চাপুন</string>
     <string name="remote_tv_keeps">কিছু বোতাম, যেমন টিভির নিজস্ব অ্যাপ বোতাম, টিভির নিজের এবং সেগুলো ঠিক করা যায় না।</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">রিমোট পরিষেবা</string>
     <string name="home_button_adb_note">ADB পাওয়া গেলে হোম বোতাম সেট করতে ADB ব্যবহার করাই সুপারিশকৃত। অ্যাক্সেসিবিলিটি ফিচারটি সেইসব ডিভাইসের জন্য যেখানে ADB চালু করা যায় না।</string>
     <string name="adb_found_title">ADB এখন কাজ করছে</string>
-    <string name="adb_found">এই ডিভাইসে এখন ADB কাজ করছে। ADB দিয়ে Vibe Launcher-কে হোম করে অ্যাক্সেসিবিলিটি হোম বোতাম বন্ধ করবেন? বাতিল করলে সব যেমন আছে থাকবে।</string>
+    <string name="adb_found">এই ডিভাইসে এখন ADB কাজ করছে। ADB দিয়ে Vibe Launcher-কে হোম করে রিমোট পরিষেবা বন্ধ করবেন? বাতিল করলে সব যেমন আছে থাকবে।</string>
     <string name="adb_worked_before">Vibe Launcher আগে এই ডিভাইসে ADB-তে যুক্ত হয়েছে, তাই সম্ভবত এটি শুধু বন্ধ আছে। ডেভেলপার বিকল্পে ডিবাগিং আবার চালু করুন।</string>
-    <string name="home_button_anyway">তবুও হোম বোতাম ব্যবহার করুন</string>
+    <string name="home_button_anyway">তবুও রিমোট পরিষেবা ব্যবহার করুন</string>
     <string name="home_key_agree">সম্মত</string>
     <string name="home_key_steps">এরপর: যে তালিকা খুলবে তাতে “%1$s” বেছে নিন, চালু করুন, তারপর হোম চাপুন।</string>
     <string name="home_key_steps_settings">পরের ধাপ: এই ডিভাইসে অ্যাক্সেসিবিলিটি সেটিংসে সরাসরি যাওয়ার পথ নেই, তাই Android-এর সেটিংস খুলবে। সেখানে ডিভাইসের পছন্দ &gt; অ্যাক্সেসিবিলিটি-তে যান, “%1$s” বেছে নিন, চালু করুন, তারপর হোম চাপুন।</string>

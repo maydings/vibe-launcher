@@ -31,7 +31,7 @@
 
     <!-- Granted by the TV's own ADB the first time Settings > Apps connects (pm grant), never by installing.
          Used for debugging on and off, the animation speeds, the TV's own screensaver on or off, turning on
-         Vibe Launcher's own Home button service, and ad blocking's Private DNS; nothing else (TvControl,
+         Vibe Launcher's own Remote service, and ad blocking's Private DNS; nothing else (TvControl,
          AdBlock). -->
     <uses-permission
         android:name="android.permission.WRITE_SECURE_SETTINGS"

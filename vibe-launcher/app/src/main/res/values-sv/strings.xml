@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">Ignorera kanalknappar på startskärmen</string>
     <string name="ignore_channel_keys_short">Kanal upp och ner gör ingenting medan Hem visas, i stället för att öppna enhetens tv-app.</string>
     <string name="remote_buttons">Fjärrkontrollens knappar</string>
-    <string name="remote_buttons_short">Ge en knapp på fjärrkontrollen något att göra i vilken app som helst: öppna en app, byta ingång eller en åtgärd. Ett tryck och ett långt tryck kan ha var sin. Pilarna, OK, Tillbaka, Hem och av/på förblir som de är.</string>
+    <string name="remote_buttons_short">Ge en knapp på fjärrkontrollen något att göra i vilken app som helst: öppna en app, byta ingång eller en åtgärd. Ett tryck och ett långt tryck kan ha var sin. Pilarna, OK, Tillbaka, Hem och av/på förblir som de är. En knapp du har ställt in slutar göra sitt vanliga jobb överallt, även när du skriver.</string>
     <string name="remote_add">Lägg till en knapp</string>
     <string name="remote_press_it">Tryck på knappen på fjärrkontrollen</string>
     <string name="remote_tv_keeps">Vissa knappar, till exempel tv:ns egna appknappar, tillhör tv:n och kan inte ställas in.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">Fjärrkontrolltjänst</string>
     <string name="home_button_adb_note">Om ADB finns rekommenderas att Hem-knappen ställs in med ADB. Tillgänglighetsfunktionen är för enheter där ADB inte går att slå på.</string>
     <string name="adb_found_title">ADB fungerar nu</string>
-    <string name="adb_found">ADB fungerar nu på den här enheten. Göra Vibe Launcher till Hem via ADB och stänga av Hem-knappen för tillgänglighet? Avbryt låter allt vara som det är.</string>
+    <string name="adb_found">ADB fungerar nu på den här enheten. Göra Vibe Launcher till Hem via ADB och stänga av fjärrkontrolltjänsten? Avbryt låter allt vara som det är.</string>
     <string name="adb_worked_before">Vibe Launcher har anslutit till ADB på den här enheten förut, så den är nog bara avstängd. Slå på felsökning igen i Utvecklaralternativ.</string>
-    <string name="home_button_anyway">Använd Hem-knappen ändå</string>
+    <string name="home_button_anyway">Använd fjärrkontrolltjänsten ändå</string>
     <string name="home_key_agree">Godkänn</string>
     <string name="home_key_steps">Nästa steg: välj ”%1$s” i listan som öppnas, slå på den och tryck sedan på hem.</string>
     <string name="home_key_steps_settings">Nästa steg: den här enheten har ingen direkt väg till tillgänglighetsinställningarna, så Androids inställningar öppnas i stället. Gå där till Enhetsinställningar &gt; Tillgänglighet, välj ”%1$s”, slå på den och tryck sedan på Hem.</string>

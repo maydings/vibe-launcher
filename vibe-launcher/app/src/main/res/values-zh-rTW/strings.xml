@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">在主畫面上忽略頻道鍵</string>
     <string name="ignore_channel_keys_short">顯示主畫面時，頻道上下鍵不會有任何作用，而不會開啟裝置的電視應用程式。</string>
     <string name="remote_buttons">遙控器按鍵</string>
-    <string name="remote_buttons_short">讓遙控器上的某個按鍵在任何應用程式中做點事：開啟應用程式、切換輸入來源或執行動作。按下和長按可以各有一個。方向鍵、OK、返回、首頁和電源維持不變。</string>
+    <string name="remote_buttons_short">讓遙控器上的某個按鍵在任何應用程式中做點事：開啟應用程式、切換輸入來源或執行動作。按下和長按可以各有一個。方向鍵、OK、返回、首頁和電源維持不變。設定過的按鍵在任何地方都不再執行原本的功能，包括輸入文字時。</string>
     <string name="remote_add">新增按鍵</string>
     <string name="remote_press_it">請按遙控器上的按鍵</string>
     <string name="remote_tv_keeps">某些按鍵（例如電視內建的應用程式按鍵）歸電視所有，無法設定。</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">遙控器服務</string>
     <string name="home_button_adb_note">有 ADB 時，建議用 ADB 設定主畫面按鈕。無障礙功能適用於無法開啟 ADB 的裝置。</string>
     <string name="adb_found_title">ADB 現在可用了</string>
-    <string name="adb_found">這台裝置的 ADB 現在可用了。要透過 ADB 將 Vibe Launcher 設為主畫面，並關閉無障礙主畫面按鈕嗎？取消則一切保持不變。</string>
+    <string name="adb_found">這台裝置的 ADB 現在可用了。要透過 ADB 將 Vibe Launcher 設為主畫面，並關閉遙控器服務嗎？取消則一切保持不變。</string>
     <string name="adb_worked_before">Vibe Launcher 以前在這台裝置上連線過 ADB，所以它很可能只是被關閉了。請在開發人員選項中重新開啟偵錯。</string>
-    <string name="home_button_anyway">仍然使用主畫面按鈕</string>
+    <string name="home_button_anyway">仍然使用遙控器服務</string>
     <string name="home_key_agree">同意</string>
     <string name="home_key_steps">下一步：在開啟的清單中選取「%1$s」並開啟，然後按主畫面鍵。</string>
     <string name="home_key_steps_settings">下一步：這台裝置沒有直達無障礙設定的入口，因此會開啟 Android 設定。請在那裡前往「裝置偏好設定 &gt; 無障礙」，選擇「%1$s」，開啟它，然後按主畫面鍵。</string>

@@ -145,10 +145,22 @@ final class RemoteButtonPages {
             return true;
         });
         cancel.setOnClickListener(v -> dialog.dismiss());
-        dialog.setOnDismissListener(d -> RemoteButtons.learner = null);
+        dialog.setOnDismissListener(d -> {
+            RemoteButtons.learner = null;
+            asking = null;
+        });
         RemoteButtons.learner = pressed;
+        asking = dialog;
         dialog.show();
         cancel.requestFocus();
+    }
+
+    /** The window asking for a button, while it's up. */
+    private Dialog asking;
+
+    /** Settings is left: the window asking for a button goes, and with it the service's wait for one. */
+    void stopAsking() {
+        if (asking != null) asking.dismiss();
     }
 
     /** One button: what a press does, what a hold does, and Remove. */

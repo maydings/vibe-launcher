@@ -268,7 +268,7 @@
     <string name="ignore_channel_keys">होमवर चॅनेल की दुर्लक्षित करा</string>
     <string name="ignore_channel_keys_short">होम दिसत असताना चॅनल वर आणि खाली काहीच करत नाहीत, डिव्हाइसचे टीव्ही अ‍ॅप उघडण्याऐवजी.</string>
     <string name="remote_buttons">रिमोटची बटणे</string>
-    <string name="remote_buttons_short">तुमच्या रिमोटवरील बटणाला कोणत्याही ॲपमध्ये करण्यासाठी काहीतरी द्या: ॲप उघडणे, इनपुट बदलणे किंवा एखादी कृती. दाबणे आणि दाबून धरणे यांची प्रत्येकी स्वतःची असू शकते. बाण, OK, मागे, होम आणि पॉवर जसे आहेत तसेच राहतात.</string>
+    <string name="remote_buttons_short">तुमच्या रिमोटवरील बटणाला कोणत्याही ॲपमध्ये करण्यासाठी काहीतरी द्या: ॲप उघडणे, इनपुट बदलणे किंवा एखादी कृती. दाबणे आणि दाबून धरणे यांची प्रत्येकी स्वतःची असू शकते. बाण, OK, मागे, होम आणि पॉवर जसे आहेत तसेच राहतात. सेट केलेले बटण सगळीकडे त्याचे नेहमीचे काम करणे थांबवते, टाइप करतानाही.</string>
     <string name="remote_add">बटण जोडा</string>
     <string name="remote_press_it">तुमच्या रिमोटवरील बटण दाबा</string>
     <string name="remote_tv_keeps">काही बटणे, जसे टीव्हीची स्वतःची ॲप बटणे, टीव्हीची असतात आणि ती सेट करता येत नाहीत.</string>
@@ -294,9 +294,9 @@
     <string name="remote_service">रिमोट सेवा</string>
     <string name="home_button_adb_note">ADB उपलब्ध असेल तर होम बटण सेट करण्यासाठी ADB वापरण्याची शिफारस आहे. सुलभता वैशिष्ट्य ज्या डिव्हाइसवर ADB चालू करता येत नाही त्यांच्यासाठी आहे.</string>
     <string name="adb_found_title">ADB आता चालते</string>
-    <string name="adb_found">या डिव्हाइसवर आता ADB चालते. ADB द्वारे Vibe Launcher ला होम करून सुलभता होम बटण बंद करायचे? रद्द केल्यास सर्व काही आहे तसे राहील.</string>
+    <string name="adb_found">या डिव्हाइसवर आता ADB चालते. ADB द्वारे Vibe Launcher ला होम करून रिमोट सेवा बंद करायची? रद्द केल्यास सर्व काही आहे तसे राहील.</string>
     <string name="adb_worked_before">Vibe Launcher आधी या डिव्हाइसवर ADB शी जोडले गेले आहे, म्हणून ते बहुधा फक्त बंद आहे. डेव्हलपर पर्यायांमध्ये डीबगिंग पुन्हा चालू करा.</string>
-    <string name="home_button_anyway">तरीही होम बटण वापरा</string>
+    <string name="home_button_anyway">तरीही रिमोट सेवा वापरा</string>
     <string name="home_key_agree">सहमत आहे</string>
     <string name="home_key_steps">पुढे: उघडणाऱ्या सूचीत “%1$s” निवडा, सुरू करा, मग होम दाबा.</string>
     <string name="home_key_steps_settings">पुढे: या डिव्हाइसमध्ये सुलभता सेटिंग्जपर्यंत थेट मार्ग नाही, म्हणून Android ची सेटिंग्ज उघडतील. तिथे डिव्हाइस प्राधान्ये &gt; सुलभता मध्ये जा, “%1$s” निवडा, चालू करा, मग होम दाबा.</string>
