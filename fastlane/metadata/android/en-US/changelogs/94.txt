@@ -1,0 +1,1 @@
+* The glow behind a tile takes its colour from a finer sample of the app's banner, so banners with a thin coloured logo on a dark background (Netflix, YouTube) no longer give a grey glow.
